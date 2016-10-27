@@ -1,3 +1,3 @@
 [[Page 1]]
 
-[Alternate Page 1[Page 1]]
+[Another Page 1](Page 1)
