@@ -33,5 +33,9 @@ KSP includes a number of stock resources that MKS utilizes and that players shou
 | `Water`             | 0.001000 | 0.00   | A raw material that can be mined, or produced from `Hydrates`. Used to grow `Supplies` and `Organics`. Can also be used in high-efficiency recyclers to greatly reduce the `Supplies` that Kerbals consume. Can be split in the ISRU into `LqdHydrogen` and `Oxidizer`.
 
 ## Flowchart
+## <a name="conversion" />Resource Conversion Flowcharts
+Resource conversion is accomplished through a variety of modules. Details of each module can be found on the respective pages. 
+
+_[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
 
 ![](http://i.imgur.com/YYDXetX.png)
