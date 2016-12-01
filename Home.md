@@ -2,7 +2,7 @@
 
 [[ Page 1 Link | Page 1#page-one-link]]
 
-[[ Page 1 Second Title | Page 1#Page-one-second-title]]
+[[ Page 1 Second Title | Page 1#page-one-second-title]]
 
 [Another Page 1](Page 1)
 
