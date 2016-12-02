@@ -5,7 +5,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
 
    * Construction Ports
       * [Construction Port Jr.](#construction-port-jr)
-      * [Construction Port](#clamp-o-tron-construction-port)
+      * [Construction Port](#construction-port-regular)
       * [Construction Port Sr.](#clamp-o-tron-construction-port-sr)
    * [Part Movers](#pal-part-movers)
       * [Manipulator Claw](#pal-manipulator-claw)
@@ -41,16 +41,11 @@ Great for large bases and stations, or building larger vessels in orbit!
 
 | Part | Description |
 |------|:------------|  
-| ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | <a name="construction-port-jr"> Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. |
+| <a name="construction-port-jr"> ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. |
+| <a name="construction-port-regular"> ![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png)  | Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. |
+| <a name="construction-port-sr"> ![Clamp-O-Tron Construction Port sr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port3.png)  |  Variants of the popular Clamp-O-Tron Docking Ports Sr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. |
 
-### Clamp-O-Tron Construction Port
-![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png) 
->Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports.
-
-### Clamp-O-Tron Construction Port Sr.
-![Clamp-O-Tron Construction Port sr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port3.png) 
->Variants of the popular Clamp-O-Tron Docking Ports Sr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports.
-See 'Konstruction Ports' for more info . . .
+See [[Function: Konstruction]] for more information.
 
 ## PAL Part Movers
 
