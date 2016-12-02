@@ -63,27 +63,18 @@ See [[Function: Konstruction]] for more information.
 |------|:------------|-----:|-----:| 
 | <a name="pal-counterweight"> ![PAL Counterweight](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/counter.png) | **PAL Counterweight** - An inline counterweight for your konstruction vehicles.  Can be loaded and unloaded in-situ with local material (i.e. space rocks and space dirt!) | 200 | 3.25 |
 | <a name="pal-humpback-truss"> ![PAL Humpback Truss](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/humpback.png) | **PAL Humpback Truess** - An open-frame elevated short truss segment to allow higher mounting points for winches, couplers, etc. | 200 | 0.75 |
-| <a name="pal-multi-point-truss-segment"> ![PAL Multi-Mount Truss Segment](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/multimount.png) | **PAL Multi-Point Truss Segment** - A short truss segment with both upper and lower side mounting points for more konstruction goodness! | 200 | 0.60 |
+| <a name="pal-multi-mount-truss-segment"> ![PAL Multi-Mount Truss Segment](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/multimount.png) | **PAL Multi-Point Truss Segment** - A short truss segment with both upper and lower side mounting points for more konstruction goodness! | 200 | 0.60 |
 | <a name="pal-truss"> ![PAL Truss Segment](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/truss.png) | **PAL Truss** - This large, structural truss can be used to attach various konstruction parts. | 200 | 1.80 |
-
-### PAL Ladder
-![PAL Ladder](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/ladders.png)
->An extra long ladder suitable for climbing onto PAL-based konstruction vehicles.
-
-### PAL Stabilizer
-![PAL Stabilizer](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/stabalizer.png)
->A deployable stabilizer that can be raised and lowered, as well as extended for horizontal stability. See [Servos & Magnets][servo-mag] for more info . . .
+| <a name="pal-ladder"> ![PAL Ladder](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/ladders.png) | **PAL Ladder** - An extra long ladder suitable for climbing onto PAL-based konstruction vehicles. | 750 | 0.05 |
+| <a name="pal-stabilizer"> ![PAL Stabilizer](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/stabalizer.png) | **PAL Stabilizer** - A deployable stabilizer that can be raised and lowered, as well as extended for horizontal stability. | 750 | 1.25 |
 
 ## PAL Wheels
 
-### PAL Adjustable Wheel (Inline)
-![PAL Adjustable Wheel In](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustin.png)
-
-### PAL Adjustable Wheel (Lateral)
-![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustlat.png)
-
-### PAL Wheel
-![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheelret.png)
+| Part | Description | Cost | Mass |
+|------|:------------|-----:|-----:| 
+| <a name="pal-adjustable-wheel-inline"> ![PAL Adjustable Wheel In](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustin.png) | **PAL Adjustable Wheel (Inline)** - A ruggedized all-terrain wheel, can be stoesed when not in use. | 750 | 1.25 |
+| <a name="pal-adjustable-wheel-lateral"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustlat.png) | **PAL Adjustable Wheel (Lateral)** - A ruggedized all-terrain wheel, can be stoesed when not in use. | 750 | 1.25 |
+| <a name="pal-wheel"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheelret.png) | **PAL Wheel** -  | | |
 
 ### PAL Mini Wheel
 ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheel.png)
