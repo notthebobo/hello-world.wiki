@@ -38,7 +38,7 @@ Great for large bases and stations, or building larger vessels in orbit!
 
 ## Clamp-O-Tron Construction Ports
 
-| Part | Description | Cost | Mass (T) | 
+| Part | Description | Cost | Mass | 
 |------|:------------|-----:|-----:|
 | <a name="construction-port-jr"> ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 800 | 0.02 |
 | <a name="construction-port-regular"> ![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png)  | Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 280 | 0.05 |
