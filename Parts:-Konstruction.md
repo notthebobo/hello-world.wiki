@@ -4,7 +4,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
 <!-- Note to editors: Links may be defined as 'references', with the full URL elsewhere - in this case at the end of the article. -->
 
    * Construction Ports
-      * [Construction Port Jr.](#clamp-o-tron-construction-port-jr)
+      * [Construction Port Jr.](#construction-port-jr)
       * [Construction Port](#clamp-o-tron-construction-port)
       * [Construction Port Sr.](#clamp-o-tron-construction-port-sr)
    * [Part Movers](#pal-part-movers)
@@ -41,7 +41,7 @@ Great for large bases and stations, or building larger vessels in orbit!
 
 | Part | Description |
 |------|:------------|  
-| ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | <a name="clamp-o-tron-construction-port-jr" >Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. |
+| ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | <a name="construction-port-jr"> Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. |
 
 ### Clamp-O-Tron Construction Port
 ![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png) 
