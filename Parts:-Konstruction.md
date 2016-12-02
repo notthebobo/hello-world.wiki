@@ -38,27 +38,23 @@ Great for large bases and stations, or building larger vessels in orbit!
 
 ## Clamp-O-Tron Construction Ports
 
-| Part | Description | Cost | Mass | 
-|------|:------------|-----:|-----:|
-| <a name="construction-port-jr"> ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 800 | 0.02 |
-| <a name="construction-port-regular"> ![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png)  | Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 280 | 0.05 |
-| <a name="construction-port-sr"> ![Clamp-O-Tron Construction Port sr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port3.png)  |  Variants of the popular Clamp-O-Tron Docking Ports Sr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 980 | 0.2 |
+| Part | Description | Cost | Mass |
+|------|:------------|-----:|-----:| 
+| <a name="construction-port-jr"> ![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  | Clamp-O-Tron Construction Port Jr. - Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 800 | 0.02 |
+| <a name="construction-port-regular"> ![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png)  | Clamp-O-Tron Construction Port - Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 280 | 0.05 |
+| <a name="construction-port-sr"> ![Clamp-O-Tron Construction Port sr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port3.png)  |  Clamp-O-Tron Construction Port Sr - Variants of the popular Clamp-O-Tron Docking Ports Sr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 980 | 0.2 |
 
 See [[Function: Konstruction]] for more information.
 
 ## PAL Part Movers
 
-### PAL Manipulator Claw
-![PAL Manipulator Claw](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Grabber.png) 
->A fully articulated manipulator suitable for grasping and moving parts or holding parts in place.  Not for use in retrieving Kerbals. See 'Konstruction Ports' for more info . . .
+| Part | Description | Cost | Mass |
+|------|:------------|-----:|-----:| 
+| <a name="pal-part-movers"> ![PAL Manipulator Claw](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Grabber.png) | PAL Manipulator Crane - A fully articulated manipulator suitable for grasping and moving parts or holding parts in place.  Not for use in retrieving Kerbals. | 750 | 1.25 |
+| <a name="pal-forklift"> ![PAL Forklift](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/fork.png) | PAL Forklift - An articulated forklift useful for transporting large parts. | 750 | 1.25 |
+| <a name=""> ![PAL Crane](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Crane.png) | PAL Crane - A mobile crane with integrated magnet for getting stuff from here to there! | 750 | 1.25 |
 
-### PAL Forklift
-![PAL Forklift](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/fork.png) 
->An articulated forklift useful for transporting large parts.See Servos & Magnets for more info . . 
-PAL Crane - A mobile crane with integrated magnet for getting stuff from here to there! See [Servos & Magnets][servo-mag] for more info . . .
-
-### PAL Magnetic Coupler
-![PAL Magnetic Coupler](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magnet.png)
+ ![PAL Magnetic Coupler](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magnet.png) | 
 >This module features a powerful electromagent in its undercarriage, useful for securing and transporting large or bulky parts. See [Servos & Magnets][servo-mag] for more info . . .
 
 ### PAL Magno-Pad
