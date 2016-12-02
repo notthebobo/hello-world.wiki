@@ -6,7 +6,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
    * Construction Ports
       * [Construction Port Jr.](#construction-port-jr)
       * [Construction Port](#construction-port-regular)
-      * [Construction Port Sr.](#clamp-o-tron-construction-port-sr)
+      * [Construction Port Sr.](#construction-port-sr)
    * [Part Movers](#pal-part-movers)
       * [Manipulator Claw](#pal-manipulator-claw)
       * [Forklift](#pal-forklift)
