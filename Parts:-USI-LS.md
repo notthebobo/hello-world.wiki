@@ -51,6 +51,7 @@ Nom-O-Matic 25000-I | 1.52     | 300          | 300     | 600              | 300
 ## Recyclers
 Recyclers allow you to reduce the `Supplies` used by your Kerbals.  There are two sizes. The smaller is designed to be added outside a vessel or base and the larger is designed to be placed inline with other modules.
 
+_Note this section may need to be updated for the latest 0.50 numbers_
 
 Recycler                 | `ElectricCharge` per day | Recycler % | Crew Afected |
 -------------------------|--------------------------|------------|--------------|
