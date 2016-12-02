@@ -72,16 +72,17 @@ See [[Function: Konstruction]] for more information.
 
 | Part | Description | Cost | Mass |
 |------|:------------|-----:|-----:| 
-| <a name="pal-adjustable-wheel-inline"> ![PAL Adjustable Wheel In](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustin.png) | **PAL Adjustable Wheel (Inline)** - A ruggedized all-terrain wheel, can be stoesed when not in use. | 750 | 1.25 |
-| <a name="pal-adjustable-wheel-lateral"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustlat.png) | **PAL Adjustable Wheel (Lateral)** - A ruggedized all-terrain wheel, can be stoesed when not in use. | 750 | 1.25 |
-| <a name="pal-wheel"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheelret.png) | **PAL Wheel** -  | | |
-
-### PAL Mini Wheel
-![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheel.png)
->Ruggedized all terrain wheels, can be stowed when not in use. See [Servos & Magnets][servo-mag] for more info . . .
+| <a name="pal-adjustable-wheel-inline"> ![PAL Adjustable Wheel In](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustin.png) | **PAL Adjustable Wheel (Inline)** - A ruggedized all-terrain wheel, can be stowed when not in use. | 750 | 1.25 |
+| <a name="pal-adjustable-wheel-lateral"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustlat.png) | **PAL Adjustable Wheel (Lateral)** - A ruggedized all-terrain wheel, can be stowed when not in use. | 750 | 1.25 |
+| <a name="pal-wheel"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheelret.png) | **PAL Wheel** - A ruggedized all-terrain wheel, can be stowed when not in use. | 750 | 1.25 |
+| <a name="pal-mini-wheel"> ![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheel.png) | **PAL Mini Wheel** - A smaller version of the PAL's ruggedized all terrain wheel | 750 | 0.50 |
 
 ## Cradle (2.5m & 3.75m)
-![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png)
->A platform suitable for horizontally deploying 2.5m & 3.75 modules.  Includes independently adjustable stabilizers.
+| Part | Description | Cost | Mass |
+|------|:------------|-----:|-----:| 
+| ![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png) | ** Cradle (2.5m)** - 
+A platform suitable for horizontally deploying 2.5m & 3.75 modules.  Includes independently adjustable stabilizers. | 200 | 1.00 |
+| ![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png) | ** Cradle (2.5m)** - 
+A platform suitable for horizontally deploying 2.5m & 3.75 modules.  Includes independently adjustable stabilizers. | 200 | 2.50 |
 
 [servo-mag]: https://github.com/BobPalmer/MKS/wiki/Konstruction-Guide-:-Servos,-Magnets-&-Docking-Ports
