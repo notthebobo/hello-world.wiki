@@ -3,7 +3,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
 
 <!-- Note to editors: Links may be defined as 'references', with the full URL elsewhere - in this case at the end of the article. -->
 
-   * [Construction Ports](#construction-ports)
+   * [Construction Ports](#clamp-o-tron-construction-ports)
       * [Construction Port Jr.](#construction-port-jr)
       * [Construction Port](#construction-port-regular)
       * [Construction Port Sr.](#construction-port-sr)
@@ -37,7 +37,6 @@ Design your assembly in the VAB, cut it up and add construction ports, reassembl
 Great for large bases and stations, or building larger vessels in orbit!
 
 ## Clamp-O-Tron Construction Ports
-
 
 | Part | Description | Cost | Mass (T) | 
 |------|:------------|-----:|-----:|
