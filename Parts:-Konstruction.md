@@ -3,7 +3,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
 
 <!-- Note to editors: Links may be defined as 'references', with the full URL elsewhere - in this case at the end of the article. -->
 
-   * Construction Ports
+   * [Construction Ports](#construction-ports)
       * [Construction Port Jr.](#construction-port-jr)
       * [Construction Port](#construction-port-regular)
       * [Construction Port Sr.](#construction-port-sr)
