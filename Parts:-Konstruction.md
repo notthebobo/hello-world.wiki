@@ -10,6 +10,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
    * [Part Movers](#pal-part-movers)
       * [Manipulator Claw](#pal-manipulator-claw)
       * [Forklift](#pal-forklift)
+      * [Crane](#pal-crane)
       * [Magnetic Coupler](#magnetic-coupler)
       * [Magno-Pad](#magno-pad)
    * [Structural](#pal-structural)
@@ -50,9 +51,9 @@ See [[Function: Konstruction]] for more information.
 
 | Part | Description | Cost | Mass |
 |------|:------------|-----:|-----:| 
-| <a name="pal-part-movers"> ![PAL Manipulator Claw](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Grabber.png) | PAL Manipulator Crane - A fully articulated manipulator suitable for grasping and moving parts or holding parts in place.  Not for use in retrieving Kerbals. | 750 | 1.25 |
+| <a name="pal-manipulator-claw"> ![PAL Manipulator Claw](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Grabber.png) | PAL Manipulator Crane - A fully articulated manipulator suitable for grasping and moving parts or holding parts in place.  Not for use in retrieving Kerbals. | 750 | 1.25 |
 | <a name="pal-forklift"> ![PAL Forklift](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/fork.png) | PAL Forklift - An articulated forklift useful for transporting large parts. | 750 | 1.25 |
-| <a name=""> ![PAL Crane](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Crane.png) | PAL Crane - A mobile crane with integrated magnet for getting stuff from here to there! | 750 | 1.25 |
+| <a name="pal-crane"> ![PAL Crane](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Crane.png) | PAL Crane - A mobile crane with integrated magnet for getting stuff from here to there! | 750 | 1.25 |
 
  ![PAL Magnetic Coupler](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magnet.png) | 
 >This module features a powerful electromagent in its undercarriage, useful for securing and transporting large or bulky parts. See [Servos & Magnets][servo-mag] for more info . . .
