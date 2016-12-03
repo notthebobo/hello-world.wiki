@@ -1,15 +1,18 @@
-Bundled with the UKS install are a variety of Kontainers for all your shipping needs.  Located in the game install under GameData/UmbraSpaceIndustries/Kontainers, and in the VAB under 'Logistics', these come in several different form factors and sizes, and most are customizable to hold specific payloads.  
+Bundled with the MKS install are a variety of Kontainers for all your shipping needs.  Located in the game install under GameData/UmbraSpaceIndustries/Kontainers, and in the VAB under 'Logistics', these come in several different form factors and sizes, and most are customizable to hold specific payloads.  
 
-* [Kontainers](#kontainers)
-* [Flat Tank](#flat-tank)
-* [Redi-Pak](#redi-pak)
-* [Tank](#tank)
-* [Tank - Round](#tank---round) - These look like large cans.
-* [Tank - Cluster](#tank---cluster) - These have seven spherical tanks arranged in a horizontal hexagon
-
+* Dry Resources
+ * [Kontainers](#kontainers)
+ * [Flat Tank](#flat-tank)
+ * [Supply Redi-Pak](#supply-redi-pak)
+* Wet Resources
+ * [Saddle Tank](#saddle-tank)
+ * [Tank](#tank)
+ * [Tank - Round](#tank---round)
+ * [Tank - Cluster](#tank---cluster)
 ---
+##Dry Resources
 
-##Kontainers
+###Kontainers
 These resemble shipping containers and come in four sizes.  They can be mounted inline or laterally.
 
 |Variant|Elements|1.25m|2.50m|3.75m|5.00m|
@@ -39,9 +42,7 @@ These resemble shipping containers and come in four sizes.  They can be mounted 
 |ColonySupplies|ColonySupplies|2000|16000|54000|128000|
 |Organics|Organics|2000|16000|54000|12800|
 
----
-
-##Flat Tank
+###Flat Tank
 These look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability.
 
 |Variant|Elements|1.25m|1.25m|2.50m|3.75m|5.00m|
@@ -72,9 +73,7 @@ These look like flat cans and are good for inline shipping and station storage. 
 |ColonySupplies|ColonySupplies|600|600|4500|15000|37500|
 |Organics|Organics|600|600|4500|15000|37500|
 
----
-
-##Supply Redi-Pak
+###Supply Redi-Pak
 This small storage package is in the same form factor as the Ranger modules.  It can be configured for any one or two particular resources
 
 |Variant|Elements|Max Amount|
@@ -105,13 +104,63 @@ This small storage package is in the same form factor as the Ranger modules.  It
 |ColonySupplies|ColonySupplies|1250|
 |Organics|Organics|1250|
 
-##Tank
+---
+
+##Wet Resources
+
+###Saddle Tank
+Saddle Tanks are in the Ranger Module form factor and can be configured to contain one resource.
+
+|Variant|Elements|Max Amount|
+|:------|:-------|---------:|
+|Karborundum|Karborundum|0|
+|Xenon|XenonGas|0|
+|Argon|ArgonGas|0|
+|LFO|LiquidFuel|112.5|
+|LFO|Oxidizer|137.5|
+|Water|Water|1250|
+|Chemicals|Chemicals|1250|
+|Mulch|Mulch|1250|
+|LH2|LqdHydrogen|5000|
+|LiqudFuel|LiquidFuel|250|
+|MonoPropellant|MonoPropellant|250|
+
+###Tank
 These large spherical tanks come in seven sizes and one stacked arrangement.  They hold one
 
+|Variant|Elements|1.25m|2.50m|3.75m|5.00m|
+|:------|:-------|----:|----:|----:|----:|
+|Karborundum|Karborundum|2500|20000|65000|160000|
+|Xenon|XenonGas|25000|200000|650000|1600000|
+|Argon|ArgonGas|250000|2000000|65000000|16000000|
+|LFO|LiquidFuel|225|1800|5850|14400|
+|LFO|Oxidizer|275|2200|7150|17600|
+|Water|Water|2500|20000|65000|160000|
+|Chemicals|Chemicals|2500|20000|65000|160000|
+|Mulch|Mulch|2500|20000|65000|160000|
+|LH2|LqdHydrogen|10000|80000|260000|640000|
+|LiqudFuel|LiquidFuel|500|4000|13000|32000|
+|MonoPropellant|MonoPropellant|500|4000|13000|32000|
 
-##Tank - Round
+###Tank - Round
+These look like large cans and can be attached in line or laterally.
 
-##Tank - Cluster
+|Variant|Elements|0.313m|1.8M|Quad Round|3.75M|5.6M|7.5M|11M|15M|
+|:------|:-------|-----:|---:|---------:|----:|---:|---:|---:|--:|
+|Karborundum|Karborundum|450|3500|14000|30000|100000|230000|750000|1800000|
+|Xenon|XenonGas|4500|35000|140000|300000|1000000|2300000|7500000|18000000|
+|Argon|ArgonGas|45000|350000|1400000|3000000|10000000|23000000|75000000|180000000|
+|LFO|LiquidFuel|40.5|315|1260|2700|9000|20700|67500|162000|
+|LFO|Oxidizer|49.5|385|1540|3300|11000|25300|82500|198000|
+|Water|Water|450|3500|14000|30000|100000|230000|750000|1800000|
+|Chemicals|Chemicals|450|3500|14000|30000|100000|230000|750000|1800000|
+|Mulch|Mulch|450|3500|14000|30000|100000|230000|750000|1800000|
+|LH2|LqdHydrogen|1800|14000|56000|120000|400000|920000|3000000|7200000|
+|LiqudFuel|LiquidFuel|90|700|2800|6000|20000|46000|150000|360000|
+|MonoPropellant|MonoPropellant|90|700|2800|6000|20000|46000|150000|360000|
+
+###Tank - Cluster
+These have actually seven spherical tanks arranged in a horizontal hexagon that are attached inline.
 
 |Elements|1.25m|2.50m|3.75m|5.00m|
 |:-------|----:|----:|----:|----:|
