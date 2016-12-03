@@ -50,4 +50,5 @@ For the tables below: ‘Months’ is habitation months added by the part in tha
 | ![DunaKerbitat](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/duna%20parts/Duna%20Module%20Cutout.png) | 'Duna' Kerbitat | Hab Common | 2 | 2.3  | 1.40 | 4 |
 | ![Tundrakerbitat2.5](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png) | `Tundra` Kerbitat (2.5m) | Hab Quarters | 2 | 18.5 | 0.00 | 0 |
 | ![TundraKerbitat3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png) | `Tundra' Kerbitat (3.75m) | Hab Quarters | 4 | 65.0 | 0.00 | 0 |
+| ![TundraKerbitat3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png) | `Tundra' Kerbitat (3.75m) | Hab Quarters | 4 | 0.0 | 2.35 | 4 |
 | ![TundraKerbitat3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png) | `Tundra' Kerbitat (3.75m) | Hab Common | 4 | 0.0 | 5.42 | 6 |
