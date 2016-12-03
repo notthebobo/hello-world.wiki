@@ -1,9 +1,9 @@
 Bundled with the MKS install are a variety of Kontainers for all your shipping needs.  Located in the game install under GameData/UmbraSpaceIndustries/Kontainers, and in the VAB under 'Logistics', these come in several different form factors and sizes, and most are customizable to hold specific payloads.  
 
 * Dry Resources
+ * [Supply Redi-Pak](#supply-redi-pak)
  * [Kontainers](#kontainers)
  * [Flat Tank](#flat-tank)
- * [Supply Redi-Pak](#supply-redi-pak)
 * Wet Resources
  * [Saddle Tank](#saddle-tank)
  * [Tank](#tank)
@@ -17,71 +17,12 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ##Dry Resources
 
-###Kontainers
-These resemble shipping containers and come in four sizes.  They can be mounted inline or laterally.
-
-|Variant|Elements|1.25m|2.50m|3.75m|5.00m|
-|:------|:-------|----:|----:|----:|----:|
-|MetallicOre|MetallicOre|2000|16000|54000|128000|
-|Uraninite|Uraninite|2000|16000|54000|128000|
-|Substrate|Substrate|2000|16000|54000|128000|
-|Minerals|Minerals|2000|16000|54000|128000|
-|Karbonite|Karbonite|2000|16000|54000|128000|
-|Commodities|ExoticMinerals|1000|8000|27000|64000|
-|Commodities|RareMetals|1000|8000|27000|64000|
-|MaterialKits|MaterialKits|2000|16000|54000|128000|
-|Metals|Metals|2000|16000|54000|128000|
-|Polymers|Polymers|2000|16000|54000|128000|
-|Supplies|Supplies|2000|16000|54000|128000|
-|Ore|Ore|400|3200|10800|25600|
-|Machinery|Machinery|2000|16000|54000|128000|
-|Recyclables|Recyclables|2000|16000|54000|128000|
-|SpecializedParts|SpecializedParts|2000|16000|54000|128000|
-|Fertilizer|Fertilizer|2000|16000|54000|128000|
-|Hydrates|Hydrates|2000|16000|54000|128000|
-|Gypsum|Gypsum|2000|16000|54000|128000|
-|Dirt|Dirt|2000|16000|54000|128000|
-|Silicates|Silicates|2000|16000|54000|128000|
-|Silicon|Silicon|2000|16000|54000|128000|
-|RefinedExotics|RefinedExotics|2000|16000|54000|128000|
-|ColonySupplies|ColonySupplies|2000|16000|54000|128000|
-|Organics|Organics|2000|16000|54000|12800|
-
-###Flat Tank
-These look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability.
-
-|Variant|Elements|1.25m|1.25m|2.50m|3.75m|5.00m|
-|:------|:-------|----:|----:|----:|----:|----:|
-|MetallicOre|MetallicOre|600|600|4500|15000|37500|
-|Uraninite|Uraninite|600|600|4500|15000|37500|
-|Substrate|Substrate|600|600|4500|15000|37500|
-|Minerals|Minerals|600|600|4500|15000|37500|
-|Karbonite|Karbonite|600|600|4500|15000|37500|
-|Commodities|ExoticMinerals|300|300|2250|7500|18750|
-|Commodities|RareMetals|300|300|2250|7500|18750|
-|MaterialKits|MaterialKits|600|600|4500|15000|37500|
-|Metals|Metals|600|600|4500|15000|37500|
-|Polymers|Polymers|600|600|4500|15000|37500|
-|Supplies|Supplies|600|600|4500|15000|37500|
-|Supplies|Mulch|0|0|0|0|0|
-|Ore|Ore|600|600|4500|15000|37500|
-|Machinery|Machinery|600|600|4500|15000|37500|
-|Recyclables|Recyclables|600|600|4500|15000|37500|
-|SpecializedParts|SpecializedParts|600|600|4500|15000|37500|
-|Fertilizer|Fertilizer|600|600|4500|15000|37500|
-|Hydrates|Hydrates|600|600|4500|15000|37500|
-|Gypsum|Gypsum|600|600|4500|15000|37500|
-|Dirt|Dirt|600|600|4500|15000|37500|
-|Silicates|Silicates|600|600|4500|15000|37500|
-|Silicon|Silicon|600|600|4500|15000|37500|
-|RefinedExotics|RefinedExotics|600|600|4500|15000|37500|
-|ColonySupplies|ColonySupplies|600|600|4500|15000|37500|
-|Organics|Organics|600|600|4500|15000|37500|
-
 ###Supply Redi-Pak
-This small storage package is in the same form factor as the Ranger modules.  It can be configured for any one or two particular resources
+| Part | Description |
+|------|:------------|
+| ![Supply Redi-Pak](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/redipack.png) | This small storage package costs 1,750 and is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
 
-|Variant|Elements|Max Amount|
+|Variant|Resource|Max Amount|
 |:------|:-------|---------:|
 |MetallicOre|MetallicOre|1250|
 |Uraninite|Uraninite|1250|
@@ -109,14 +50,84 @@ This small storage package is in the same form factor as the Ranger modules.  It
 |ColonySupplies|ColonySupplies|1250|
 |Organics|Organics|1250|
 
+###Kontainers
+
+| Desription |
+|:-----------|
+| Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes that all cost 3,800.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+
+|Variant|Resource|1.25m|2.50m|3.75m|5.00m|
+|:------|:-------|----:|----:|----:|----:|
+|MetallicOre|MetallicOre|2000|16000|54000|128000|
+|Uraninite|Uraninite|2000|16000|54000|128000|
+|Substrate|Substrate|2000|16000|54000|128000|
+|Minerals|Minerals|2000|16000|54000|128000|
+|Karbonite|Karbonite|2000|16000|54000|128000|
+|Commodities|ExoticMinerals|1000|8000|27000|64000|
+|Commodities|RareMetals|1000|8000|27000|64000|
+|MaterialKits|MaterialKits|2000|16000|54000|128000|
+|Metals|Metals|2000|16000|54000|128000|
+|Polymers|Polymers|2000|16000|54000|128000|
+|Supplies|Supplies|2000|16000|54000|128000|
+|Ore|Ore|400|3200|10800|25600|
+|Machinery|Machinery|2000|16000|54000|128000|
+|Recyclables|Recyclables|2000|16000|54000|128000|
+|SpecializedParts|SpecializedParts|2000|16000|54000|128000|
+|Fertilizer|Fertilizer|2000|16000|54000|128000|
+|Hydrates|Hydrates|2000|16000|54000|128000|
+|Gypsum|Gypsum|2000|16000|54000|128000|
+|Dirt|Dirt|2000|16000|54000|128000|
+|Silicates|Silicates|2000|16000|54000|128000|
+|Silicon|Silicon|2000|16000|54000|128000|
+|RefinedExotics|RefinedExotics|2000|16000|54000|128000|
+|ColonySupplies|ColonySupplies|2000|16000|54000|128000|
+|Organics|Organics|2000|16000|54000|12800|
+
+###Flat Tank
+
+| Description |
+|:------------|
+| Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+
+|Variant|Resource|1.25m|1.25m|2.50m|3.75m|5.00m|
+|:------|:-------|----:|----:|----:|----:|----:|
+|MetallicOre|MetallicOre|600|600|4500|15000|37500|
+|Uraninite|Uraninite|600|600|4500|15000|37500|
+|Substrate|Substrate|600|600|4500|15000|37500|
+|Minerals|Minerals|600|600|4500|15000|37500|
+|Karbonite|Karbonite|600|600|4500|15000|37500|
+|Commodities|ExoticMinerals|300|300|2250|7500|18750|
+|Commodities|RareMetals|300|300|2250|7500|18750|
+|MaterialKits|MaterialKits|600|600|4500|15000|37500|
+|Metals|Metals|600|600|4500|15000|37500|
+|Polymers|Polymers|600|600|4500|15000|37500|
+|Supplies|Supplies|600|600|4500|15000|37500|
+|Supplies|Mulch|0|0|0|0|0|
+|Ore|Ore|600|600|4500|15000|37500|
+|Machinery|Machinery|600|600|4500|15000|37500|
+|Recyclables|Recyclables|600|600|4500|15000|37500|
+|SpecializedParts|SpecializedParts|600|600|4500|15000|37500|
+|Fertilizer|Fertilizer|600|600|4500|15000|37500|
+|Hydrates|Hydrates|600|600|4500|15000|37500|
+|Gypsum|Gypsum|600|600|4500|15000|37500|
+|Dirt|Dirt|600|600|4500|15000|37500|
+|Silicates|Silicates|600|600|4500|15000|37500|
+|Silicon|Silicon|600|600|4500|15000|37500|
+|RefinedExotics|RefinedExotics|600|600|4500|15000|37500|
+|ColonySupplies|ColonySupplies|600|600|4500|15000|37500|
+|Organics|Organics|600|600|4500|15000|37500|
+
 ---
 
 ##Wet Resources
 
 ###Saddle Tank
-Saddle Tanks are in the Ranger Module form factor and can be configured to contain one resource.
 
-|Variant|Elements|Max Amount|
+| Part | Description |
+|------|:------------|
+| ![Saddle Tank](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/saddletnk.png) | The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+
+|Variant|Resource|Max Amount|
 |:------|:-------|---------:|
 |Karborundum|Karborundum|0|
 |Xenon|XenonGas|0|
@@ -131,9 +142,19 @@ Saddle Tanks are in the Ranger Module form factor and can be configured to conta
 |MonoPropellant|MonoPropellant|250|
 
 ###Tank
-These large spherical tanks come in seven sizes and one stacked arrangement.  They hold one
 
-|Variant|Elements|1.25m|2.50m|3.75m|5.00m|
+| Description |
+|-------------|
+| These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+
+| Size  | Cost |
+|------:|-----:|
+| 1.25m | 345  |
+| 2.50m | 1770 |
+| 3.75m | 5770 |
+| 5.00m |14200 |
+
+|Variant|Resource|1.25m|2.50m|3.75m|5.00m|
 |:------|:-------|----:|----:|----:|----:|
 |Karborundum|Karborundum|2500|20000|65000|160000|
 |Xenon|XenonGas|25000|200000|650000|1600000|
@@ -148,9 +169,23 @@ These large spherical tanks come in seven sizes and one stacked arrangement.  Th
 |MonoPropellant|MonoPropellant|500|4000|13000|32000|
 
 ###Tank - Round
-These look like large cans and can be attached in line or laterally.
 
-|Variant|Elements|0.313m|1.8M|Quad Round|3.75M|5.6M|7.5M|11M|15M|
+| Description |
+|-------------|
+| Round tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+
+| Size  | Cost |
+|------:|-----:|
+| 0.313m | 95 |
+| 1.800m | 405 |
+| Quad Round | 405 |
+| 3.750m | 2,640 |
+| 5.600m | 8,875 |
+| 7.500m | 20,400 |
+| 11.000m 66,600|
+| 15.000m | 159,750 |
+
+|Variant|Resource|0.313m|1.8M|Quad Round|3.75M|5.6M|7.5M|11M|15M|
 |:------|:-------|-----:|---:|---------:|----:|---:|---:|---:|--:|
 |Karborundum|Karborundum|450|3500|14000|30000|100000|230000|750000|1800000|
 |Xenon|XenonGas|4500|35000|140000|300000|1000000|2300000|7500000|18000000|
@@ -165,9 +200,12 @@ These look like large cans and can be attached in line or laterally.
 |MonoPropellant|MonoPropellant|90|700|2800|6000|20000|46000|150000|360000|
 
 ###Tank - Cluster
-These have actually seven spherical tanks arranged in a horizontal hexagon that are attached inline.
 
-|Elements|1.25m|2.50m|3.75m|5.00m|
+| Desctipyion |
+|------|
+| Cluster tanks have seven spherical tanks arranged in a horizontal hexagon that are attached inline.  They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. they cost 95, regardless of size. |
+
+|Resource|1.25m|2.50m|3.75m|5.00m|
 |:-------|----:|----:|----:|----:|
 |Karborundum|600|4500|15000|37500|
 |XenonGas|6000|45000|150000|375000|
@@ -189,7 +227,7 @@ These have actually seven spherical tanks arranged in a horizontal hexagon that 
 
 Use this container to refuel nuclear reactors
 
-|Elements|Max Amount|
+|Resource|Max Amount|
 |:-------|---------:|
 |EnrichedUranium|300|
 
@@ -197,6 +235,6 @@ Use this container to refuel nuclear reactors
 
 Use this tank to remove spent nuclear fuel from reactors
 
-|Elements|Max Amount|
+|Resource|Max Amount|
 |:-------|---------:|
 |DeletedFuel|300|
