@@ -37,3 +37,25 @@ Home time never resets of it's own accord and starts counting down from the mome
 > After 100 days on the station he boards the rocket again (Hab goes down to 30, Home is unaffected and at 951) and heads back to Kerbin, where he is recovered.
 
 ## Parts
+
+For the tables below: ‘Months’ is habitation months added by the part in that mode. ‘Multiplier’ is the habitation multiplier applied by the part in that mode. ‘Affects’ is the number of Kerbals affected by the multiplier in that mode.
+
+-   [Ranger Inflatable Habitation](#ranger-inflatable-habitation-module)
+-   [Tundra Expandable Habitat 2.75m](#tundra-expandable-habit-2.75m)
+-   [Tundra Expandable Habitat 4.25m](#tundra-expandable-habit-4.25m)
+-   [Tundra Habitation Ring](#tundra-habitation-ring)
+-   [Duna Kerbitat](#duna-Kerbitat)
+-   [Tundra Kerbitat 2.5m](#tundra-kerbitat-25m)
+-   [Tundra Kerbitat 3.75m](#tundra-kerbitat-375m)
+
+| Part | Name | Hab mode | Crew | Months | Multiplier | Affects |
+|:----:|:-----|:---------|-----:|-------:|-----------:|--------:|
+| ![RangerHab](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png) | 'Ranger' Inflatable Habitation Module | Hab Quarters | 4 | 83.6 |  0 | 0 | 
+| ![RangerHab](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png) | 'Ranger' Inflatable Habitation Module | Hab Common | 4 | 0 | 5.2 | 4 |
+| ![TundraEx2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png) | 'Tundra' Expandable Habitat 2.75m | Hab Quarters | 6 | 19.8 | 0 | 0 |
+| ![Tundra 4.25](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png) | 'Tundra' Expandable Habitat 4.25m | Hab Quarters | 6 | 77 | 0 | 0 |
+| ![Habring](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png) | 'Tundra' Habitation Ring | Hab Quarters | 10 | 497.5 | 0 | 0 |
+| ![DunaKerbitat](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/duna%20parts/Duna%20Module%20Cutout.png) | 'Duna' Kerbitat | Hab Common | 2 | 2.3  | 1.4 | 4 |
+| ![Tundrakerbitat2.5](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png) | `Tundra` Kerbitat (2.5m) | Hab Quarters | 2 | 18.5 | 0 | 0 |
+| ![TundraKerbitat3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png) | `Tundra' Kerbitat (3.75m) | Hab Quarters | 4 | 65 | 0 | 0 |
+| ![TundraKerbitat3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png) | `Tundra' Kerbitat (3.75m) | Hab Common | 4 | 0 | 5.42 | 6 |
