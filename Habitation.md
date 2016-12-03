@@ -40,14 +40,6 @@ Home time never resets of it's own accord and starts counting down from the mome
 
 For the tables below: ‘Months’ is habitation months added by the part in that mode. ‘Multiplier’ is the habitation multiplier applied by the part in that mode. ‘Affects’ is the number of Kerbals affected by the multiplier in that mode.
 
--   [Ranger Inflatable Habitation](#ranger-inflatable-habitation-module)
--   [Tundra Expandable Habitat 2.75m](#tundra-expandable-habit-2.75m)
--   [Tundra Expandable Habitat 4.25m](#tundra-expandable-habit-4.25m)
--   [Tundra Habitation Ring](#tundra-habitation-ring)
--   [Duna Kerbitat](#duna-Kerbitat)
--   [Tundra Kerbitat 2.5m](#tundra-kerbitat-25m)
--   [Tundra Kerbitat 3.75m](#tundra-kerbitat-375m)
-
 | Part | Name | Hab mode | Crew | Months | Multiplier | Affects |
 |:----:|:-----|:---------|:----:|-------:|-----------:|:-------:|
 | ![RangerHab](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png) | 'Ranger' Inflatable Habitation Module | Hab Quarters | 4 | 83.6 |  0.00 | 0 | 
