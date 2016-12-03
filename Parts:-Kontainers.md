@@ -9,6 +9,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
  * [Tank](#tank)
  * [Tank - Round](#tank---round)
  * [Tank - Cluster](#tank---cluster)
+* Nuclear Containers
+ * [Nuclear Fuel Container](#nuclear-fuel-container)
+ * [Nuclear Waste Container](#nuclear-waste-container)
 
 ---
 
@@ -178,3 +181,22 @@ These have actually seven spherical tanks arranged in a horizontal hexagon that 
 |LiquidFuel|120|900|3000|7500|
 |MonoPropellant|120|900|3000|7500|
 
+---
+
+## Nuclear Fuel
+
+###Nuclear Fuel Container
+
+Use this container to refuel nuclear reactors
+
+|Elements|Max Amount|
+|:-------|---------:|
+|EnrichedUranium|300|
+
+###Nuclear Waste Container
+
+Use this tank to remove spent nuclear fuel from reactors
+
+|Elements|Max Amount|
+|:-------|---------:|
+|DeletedFuel|300|
