@@ -144,7 +144,7 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 ###Tank
 
 | Description |
-|-------------|
+|:------------|
 | These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
 
 | Size  | Cost |
@@ -171,18 +171,18 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 ###Tank - Round
 
 | Description |
-|-------------|
+|:------------|
 | Round tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
 
-| Size  | Cost |
-|------:|-----:|
-| 0.313m | 95 |
-| 1.800m | 405 |
-| Quad Round | 405 |
-| 3.750m | 2,640 |
-| 5.600m | 8,875 |
-| 7.500m | 20,400 |
-| 11.000m 66,600|
+| Size    | Cost    |
+|--------:|--------:|
+|  0.313m |      95 |
+|  1.800m |     405 |
+| Quad Round |  405 |
+|  3.750m |   2,640 |
+|  5.600m |   8,875 |
+|  7.500m |  20,400 |
+| 11.000m |  66,600 |
 | 15.000m | 159,750 |
 
 |Variant|Resource|0.313m|1.8M|Quad Round|3.75M|5.6M|7.5M|11M|15M|
@@ -201,8 +201,8 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ###Tank - Cluster
 
-| Desctipyion |
-|------|
+| Description |
+|:------------|
 | Cluster tanks have seven spherical tanks arranged in a horizontal hexagon that are attached inline.  They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. they cost 95, regardless of size. |
 
 |Resource|1.25m|2.50m|3.75m|5.00m|
@@ -225,7 +225,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ###Nuclear Fuel Container
 
-Use this container to refuel nuclear reactors
+| Description |
+|:------------|
+| Use this container to refuel nuclear reactors.  It cost 269,500. |
 
 |Resource|Max Amount|
 |:-------|---------:|
@@ -233,8 +235,10 @@ Use this container to refuel nuclear reactors
 
 ###Nuclear Waste Container
 
-Use this tank to remove spent nuclear fuel from reactors
+| Description |
+|:------------|
+| Use this tank to remove spent nuclear fuel from reactors.  It costs 3,800 |
 
 |Resource|Max Amount|
 |:-------|---------:|
-|DeletedFuel|300|
+|DeletedFuel| 300 |
