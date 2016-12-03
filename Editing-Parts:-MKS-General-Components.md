@@ -47,56 +47,10 @@ MKS has developed its own take on this, providing two capabilities for remotely 
 ## Landing Support
 The following items assist you in getting your base to where you want it.
 
-### Inflatable LFO Tank
->An inflatable LFO tank!
-
-Cost    | Mass (T) |
---------|----------|
-500     | 0.25     |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|---------|------|
-Liquid Fuel       | 0       | 315  |
-Oxidizer          | 0       | 385  |
-
-
-### Landing Stabilizer
-![Landing Stabilizer](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/landingleg.png)
->A large stabilizer, great for landing your payload or base component when you can't find a level place to land!
-
-Cost    | Mass (T) |
---------|----------|
-100     | 0.053    |
-
-### Landing Modular Wheel
-![Landing Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/landingwheels.png)
->A small trolley wheel for moving base components around
-
-Cost    | Mass (T) |
---------|----------|
-100     | 0.05     |
-
-### SkyCrane
-![SkyCrane](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/skycrane.png)
->A sky crane with four deployable engines
-
-Cost    | Mass (T) |
---------|----------|
-800     | 0.65     |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|---------|------|
-Electric Charge   | 1000    | 1000 |
-
-### Wide landing leg
-![Wide Landing Leg](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/wideleg.png)
-> A wide landing leg with a built in rotator suitable for compact payloads
-
-Cost    | Mass (T) |
---------|----------|
-200     | 0.05     |
-
+| Part | Cost | Mass (T) | Description | Storable Resource (Amount)
+|:----:|:----:|:--------:|:------------|:-------------------------- |
+| | 500 | 0.250 | **Inflatable LFO Tank** - An inflatable LFO tank! | `LiquidFuel`(315), `Oxidizer`(385) |
+| ![Landing Stabilizer](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/landingleg.png) | 100 | 0.053 | **Landing Stabilizer** - A large stabilizer, great for landing your payload or base component when you can't find a level place to land! | |
+| ![Landing Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/landingwheels.png) | 100 | 0.050 | **Landing Modular Wheel** - A small trolley wheel for moving base components around | |
+| ![SkyCrane](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/skycrane.png) | 800 | 0.650 | **SkyCrane** - A sky crane with four deployable engines | `ElectricCharge`(1000) |
+| ![Wide Landing Leg](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/wideleg.png) | 200 | 0.050 | **Wide landing leg** - A wide landing leg with a built in rotator suitable for compact payloads |
