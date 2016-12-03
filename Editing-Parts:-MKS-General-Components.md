@@ -31,40 +31,16 @@ Several items have been provided to help with constructing bases.  In addition t
 
 ---
 
+
 ## Extraplanetary Launchpads
 [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/index.php?/topic/54284-12-extraplanetary-launchpads-v552/) is a separate mod that allows initially constructing ships, bases, and other items in the SPH or VAB and then using special parts and processes to construct them on other planetary objects using launchpads or stakes.  
 
-MKS has developed its own take on this, providing two capabilities for remotely building ships and other craft.
+MKS has developed its own take on this, providing two capabilities for remotely building ships and other craft.  Each part can store a certain amount of `MaterialKits` and `SpecializedParts`.
 
-### UKS Mobile Launch Platform
->A mobile platform for building rockets off-planet!
-
-Cost    | Mass (T) |
---------|----------|
-84,000  | 5        |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|---------|------|
-Material Kits     | 1000    | 1000 |
-Specialized Parts | 1000    | 1000 |
-
-
-### UKS Orbital Shipyard
->An orbital platform for building rockets in space!  Includes rocket construction capabilities.
-
-Cost    | Mass (T) |
---------|----------|
-84,000  | 5.5      |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|---------|------|
-Material Kits     | 1000    | 1000 |
-Specialized Parts | 1000    | 1000 |
-
+| Cost | Mass (T) | Definition | `MaterialKits` | `SpecializedParts` |
+|-----:|---------:|:-----------|---------------:|-------------------:|
+| 84,000 | 5.0    | **UKS Mobile Launch Platform** - A mobile platform for building rockets off-planet! | 1000 | 1000 |
+|  4,000 | 5.5    | **UKS Orbital Shipyard** - An orbital platform for building rockets in space!  Includes rocket construction capabilities. | 1000 | 1000 |
 
 ---
 
