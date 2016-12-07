@@ -31,16 +31,18 @@ The resources that can be manufactured are:
 
 ##Chemicals
 
-| Part                                    | Module    | :zap: | :gear:  | Input       | Output      | Ratio  | 
-|:----------------------------------------|:----------|:-----:|:-------:|:------------|:------------|:-----------------------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 6,732 | 0.00167 | `Substrate` | `Chemicals` | 0.26 / 6.48 = 4% | 
+| Part                                    | Module    | :zap:   | :gear:  | Input            | Output           | Ratio  | 
+|:----------------------------------------|:----------|:-------:|:-------:|:----------------:|:----------------:|:------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter | Chemicals | 6,732   | 0.00167 | 6.48 `Minerals`  | 0.26 `Chemicals` | 4.0% | 
+| 'Tundra' Industrial Refinery            | Chemicals | 114,192 | 0.14333 | 108 `Minerals`   | 4.39 `Chemicals` | 4.1% |
+| 'Tundra' Recycling Module               | Recycling | 221,760 | 0.14333 | 144 `Recyclables`| 27.72 `Chemicals`| 19.3% |
 
 ---
 
 ##ColonySupplies
-| Part                                    | Module    | :zap: | :gear:  | Input       | Output      | Ratio  | 
-|:----------------------------------------|:----------|:-----:|:-------:|:------------|:------------|:-----------------------:|
-
+| Part                                    | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
+|:----------------------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 6,732 | 0.00167 | 6.48 `Substrate` | 0.26 `Chemicals` | 4% | 
 
 ---
 
