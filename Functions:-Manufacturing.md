@@ -8,7 +8,7 @@ The sections below show, buy resource, the parts that can produce each resource.
 
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
-* [ColonySupplies](#colonysupplies
+* [ColonySupplies](#colonysupplies)
 * [ElectricCharge](#electriccharge)
 * [Fertilizer](#fertilizer)
 * [Machinery](#machinery)
@@ -27,9 +27,9 @@ The resources that can be manufactured are:
 
 ##Chemicals
 
-| Part | Module        | Input Resource | Output Resource | Ratio (Output / Input)  | EC    | Machinery | 
-|:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | `Substrate`    | `Chemicals`         | 0.26 / 6.48 = 4%        | 6,732 | 0.00167   |
+| Part | Module | :zap | :gear: | Input Resource | Output Resource | Ratio (Output / Input)  | 
+|:-----|:-------|-----:|-------:|:---------------|:----------------|:-----------------------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter | 6,732 | 0.00167 | Polymer | `Substrate` | `Chemicals` | 0.26 / 6.48 = 4% | 
 
 ---
 
