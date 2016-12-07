@@ -98,10 +98,10 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                        | Module         | :zap:  | :gear:  | Input       | Output              | Ratio  | 
 |:----------------------------|:---------------|:------:|:-------:|:-----------:|:-------------------:|:------:|
-|'Duna' Agricultural          | Agriculture(D) | 19,656 | 0.00667 |  9.0 `Dirt` + 9.0 `Water` + 0.72 `Organics` + 0.1833 `Fertilizer` | 0.90 `Organics` | 4.8% |
+|'Duna' Agricultural          | Agriculture(D) | 19,656 | 0.00667 |  9.0 `Dirt` + 9.0 `Water` + 0.72 `Organics` + 0.01833 `Fertilizer` | 0.90 `Organics` | 4.8% |
 |'Duna' Agricultural          | Agriculture(S) | 18,504 | 0.00667 |  8.1 `Substrate` + 8.1 `Water` 0.65 `Organics` + 0.03167 `Fertilizer` | 1.62 `Organics` | 9.6% |
 |'Tundra' Agriculture (2.5m)  | Agriculture(D) | 32,616 | 0.00667 | 14.94 `Dirt` + 14.94 `Water` 1.2 `Organics` + 0.03 `Fertilizer` | 1.94 `Organics` | 6.2% |
-|'Tundra' Agriculture (2.5m)  | Agriculture(S) | 30,852 | 0.00667 | 13.5 `Substrate` + 13.5 `Water` + 1.08 `Organics` + 0.533 `Fertilizer` | 2.7 `Organics`| 9.6% |
+|'Tundra' Agriculture (2.5m)  | Agriculture(S) | 30,852 | 0.00667 | 13.5 `Substrate` + 13.5 `Water` + 1.08 `Organics` + 0.0533 `Fertilizer` | 2.7 `Organics`| 9.6% |
 |'Tundra' Agriculture (3.75m) | Agriculture(D) | 56,556 | 0.02833 | 25.92 `Dirt` + 25.92 `Water` + 2.07 `Organics` + 0.05167 `Fertilizer` | 2.59 `Organics` | 4.8% | 
 |'Tundra' Agriculture (3.75m) | Agriculture(S) | 53,856 | 0.02833 | 23.58 `Substrate` + 23.58 `Water` + 1.89 `Organics` + 0.095 `Fertilizer`  | 4.72 `Organics` | 9.6% |
 
