@@ -7,6 +7,7 @@ There are different parts that can convert one or more resources into other reso
 The sections below show, buy resource, the parts that can produce each resource.  It lists the input resources, :zap:`ElectricCharge`, and :gear:`Machinery' required per hour, along with their efficiency, calculated as the output divided by the input.
 
 > For example, if Ranger Portable Smelter converts 6.48 `Substrate` into 0.26 `Chemicals` per hour
+
 > 0.26 / 6.48 = 4%
 
 The resources that can be manufactured are:
@@ -30,13 +31,16 @@ The resources that can be manufactured are:
 
 ##Chemicals
 
-| Part | Module | :zap: | :gear: | Input Resource | Output Resource | Ratio (Output / Input)  | 
-|:-----|:-------|:-----:|:------:|:---------------|:----------------|:-----------------------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer | 6,732 | 0.00167 | `Substrate` | `Chemicals` | 0.26 / 6.48 = 4% | 
+| Part                                    | Module    | :zap: | :gear:  | Input       | Output      | Ratio  | 
+|:----------------------------------------|:----------|:-----:|:-------:|:------------|:------------|:-----------------------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 6,732 | 0.00167 | `Substrate` | `Chemicals` | 0.26 / 6.48 = 4% | 
 
 ---
 
 ##ColonySupplies
+| Part                                    | Module    | :zap: | :gear:  | Input       | Output      | Ratio  | 
+|:----------------------------------------|:----------|:-----:|:-------:|:------------|:------------|:-----------------------:|
+
 
 ---
 
