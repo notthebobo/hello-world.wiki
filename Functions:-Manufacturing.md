@@ -3,7 +3,7 @@ There are different parts that accomplish different tasks.  All of them, however
 The parts are listed below based on their output product{
 * [Chemicals](#chemicals)
 * [Fertilizer](#fertilizer)
-* [Metal](*metal)
+* [Metal](#metal)
 * [Polymers](#polymers)
 
 Note that the Tundra Recycling Plant and Tundra Assembly Plant can produce more than one resource at a time.
