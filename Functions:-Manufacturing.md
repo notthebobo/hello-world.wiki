@@ -14,11 +14,9 @@ The sections below show the parts that can produce each resource.  The tables li
 
 > As another example, the Tundra Assembly plant uses 17.82 `Organics`, 5.94 `SpecializedParts`, and 5.94 `MaterialKits`  to produce 29.7 `ColonySupplies`
 
-> 17.82 + 5.94 + 5.94 = 29.843 resources input
+> 17.82 + 5.94 + 5.94 = 29.7 resources input
 
-> 29.7 output / 29.843 input = 99.5%
-
-> This can be thought of as taking cardboard and tape (`MaterialKits`) to package some fruit snacks (`Organics`) and disco music on a MP3 player (`SpecializedParts`) into a nice package that makes the place seem more like home.  Not much is wasted in this case, maybe some scraps of cutout cardboard, or some wasted tape (because Jeb likes playing with it).
+> 29.7 output / 29.7 input = 100%
 
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
