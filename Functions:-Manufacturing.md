@@ -1,19 +1,45 @@
-There are different parts that accomplish different tasks.  All of them, however, are geared at taking one or more resources, plus :zap:`ElectricCharge`, and producing a different resource.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`
+One of the key strategies of the mod is determining whether your base will be resupplied externally or provide for its own needs by manufacturing resources.
 
-The parts are listed below based on their output product{
+There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions: Mining]] while others must be manufactured.  Most parts have converters that only only produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
+
+:zap`ElectricCharge` is a special case in that it is stock resource.  It uses parts dedicated specifically to managing it's resource chain.
+
+The sections below show, buy resource, the parts that can produce each resource.  It lists the input resources, :zap:`ElectricCharge`, and :gear:`Machinery' required per hour, along with their efficiency, calculated as the output divided by the input.
+
+The resources that can be manufactured are:
 * [Chemicals](#chemicals)
+* [ColonySupplies](#colonysupplies
+* [ElectricCharge](#electriccharge)
 * [Fertilizer](#fertilizer)
+* [Machinery](#machinery)
 * [Metal](#metal)
+* [MaterialKits](#materialkits)
+* [Organics](#organics)
 * [Polymers](#polymers)
+* [Silicon](#silicon)
+* [SpecializedParts](#specializedparts)
+* [Water](#water)
 
-Note that the Tundra Recycling Plant and Tundra Assembly Plant can produce more than one resource at a time.
+
+
+
+---
 
 ##Chemicals
 
 | Part | Module        | Input Resource | Output Resource | Ratio (Output / Input)  | EC    | Machinery | 
 |:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 'Substrate'    | 'Chemicals'         | 0.26 / 6.48 = 4%        | 6,732 | 0.00167   |
+| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | `Substrate`    | `Chemicals`         | 0.26 / 6.48 = 4%        | 6,732 | 0.00167   |
 
+---
+
+##ColonySupplies
+
+---
+
+##ElectricCharge
+
+---
 
 ## Fertilizer
 
@@ -23,8 +49,14 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
 | 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(G) | `Gypsum`       | `Fertilizer`    | 0.78 / 5.76 = 10.1%     | 6,336 | 0.00167   | 
 | 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(M) | `Minerals`     | `Fertilizer`    | 0.26 / 6.48 = 4%        | 6,336 | 0.00167   | 
-|'Tundra' Agriculture Support Module | Fertilizer(G) | `Gypsum'   | 9.79 / 108 = 9.1% | 107,712 | 0.1433 |
+|'Tundra' Agriculture Support Module | Fertilizer(G) | `Gypsum`   | 9.79 / 108 = 9.1% | 107,712 | 0.1433 |
 |'Tundra' Agriculture Support Module | Fertilizer(G) | `Minerals` | 4.39 / 108 = 4.1% | 114,192 | 0.1433 | 
+
+---
+
+##Machinery
+
+---
 
 ##Metal
 
@@ -36,20 +68,32 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | 'Tundra' Industrial Refinery | 'Metals'    | 'MetallicOre' | `Metal ` | 0.26 / 6.48 = 4.1% | 114,192 | 0.1433 |
 | 'Tundra' Recycling Module    | 'Recycling' | 'Recyclables' | `Metal ` | 144 / 0.26 = 19.3  | 221,769 | 0.1433 |
 
+---
+
+##MaterialKits
+
+---
+
+##Organics
+
+---
 
 ##Polymers
 | Part | Module        | Input Resource | Output Resource | Ratio (Output / Input)  | EC    | Machinery | 
 |:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
 | 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 'Substrate'    | 'Polymers'  | 0.26 / 6.48 = 4%        | 6,732 | 0.00167   |
 
+---
+
+##Silicon
+
+---
+
+##SpecializedParts
+
+---
+
+##Water
 
 
-##Tundra Modules
-
-
-
-**TBD - Provide overview on purpose of Machinery, Material Kits, Colony Supplies, Specialty Parts, Electric Charge**
-
-**TBD - Describe manufactugin resource chains and parts that convert them, e.g., `Uraninite` >= `EnrichedUranium` or `DepletedFuel` + `ElectricCharge` in Nuclear Fuel Plant**
-
-**Look at KSPedia Parts & Supplies Manufacturing and Resource Processing pages for content**
+**TBD - Look at KSPedia Parts & Supplies Manufacturing and Resource Processing pages for additional content**
