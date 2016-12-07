@@ -16,6 +16,8 @@ The sections below show, buy resource, the parts that can produce each resource.
 
 > 29.7 / 29.843 = 99.5%
 
+> This can be thought of as taking cardboard `MaterialKits` to package some fruit snacks ('Organics`) and disco CDs (`SpecializedParts`) into a nice package that makes the place seem more like home.  Not much is wasted in this case.
+
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
 * [ColonySupplies](#colonysupplies)
