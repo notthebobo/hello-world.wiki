@@ -52,7 +52,10 @@ The resources that can be manufactured are:
 ---
 
 ##ElectricCharge
-
+| Part                        | Module     | :zap:   | :gear:  | Input              | Output                 | Ratio  | 
+|:----------------------------|:-----------|:-------:|:-------:|:------------------:|:----------------------:|:------:|
+| 'Tundra' Nuclear Fuel Plant | Breeder    | 161,280 | 0.1433  | 144 `DepletedFuel` | 29.7 `EnrichedUranium` | 20.6%  |
+| 'Tundra' Nuclear Fuel Plant | Centrifuge | 161,280 | 0.1433  | 144 `Uraninite`    | 29.7 `EnrichedUranium` | 20.6%  |
 ---
 
 ## Fertilizer
@@ -142,4 +145,4 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ===
 
 ###Footnotes
-<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
+<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
