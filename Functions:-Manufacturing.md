@@ -119,4 +119,4 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 
 ###Footnotes
-<\<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
+<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
