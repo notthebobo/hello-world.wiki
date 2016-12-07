@@ -105,12 +105,15 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |'Tundra' Agriculture (2.5m)  | Agriculture(S) | 30,852 | 0.00667 | 13.5 `Substrate` + 13.5 `Water` + 1.08 `Organics` + 0.533 `Fertilizer` | 2.7 `Organics`| 9.6% |
 |'Tundra' Agriculture (3.75m) | Agriculture(D) | 56,556 | 0.02833 | 25.92 `Dirt` + 25.92 `Water` + 2.07 `Organics` + 0.05167 `Fertilizer` | 2.59 `Organics` | 4.8% | 
 |'Tundra' Agriculture (3.75m) | Agriculture(S) | 53,856 | 0.02833 | 23.58 `Substrate` + 23.58 `Water` + 1.89 `Organics` + 0.095 `Fertilizer`  | 4.72 `Organics` | 9.6% |
+
 ---
 
 ##Polymers
-| Part | Module        | Input Resource | Output Resource | Ratio (Output / Input)  | EC    | Machinery | 
-|:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 'Substrate'    | 'Polymers'  | 0.26 / 6.48 = 4%        | 6,732 | 0.00167   |
+| Part                                    | Module   | :zap:  | :gear:  | Input            | Output          | Ratio  | 
+|:----------------------------------------|:---------|:------:|:-------:|:----------------:|:---------------:|:------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer  |  6,732 | 0.00167 | 6.48 'Substrate` | 0.26 'Polymers' | 4.0%   |
+| 'Tundra' Industrial Refinery            | Polymers |114,192 | 0.1433  | 108 `Substrate`  | 4.39 `Polymers` | 4.1%   |
+| 'Tundra' Recycling Module               | Recycling|221,760 | 0.1433  |144 `Recyclables` | 27.72 `Polymers`| 19.3%  |
 
 ---
 
