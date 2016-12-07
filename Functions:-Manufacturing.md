@@ -80,7 +80,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                     | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
 |:-------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
-| 'Tundra' Assembly Plant  |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 'Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 100% |
+| 'Tundra' Assembly Plant  |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 `Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 100% |
 
 ---
 
@@ -88,9 +88,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                                    | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
 |:----------------------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 'MetallicOre'| 0.26 'Metal` | 4.0% |
-| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 108 'MetallicOre'| 4.39 `Metal` | 4.1% |
-| 'Tundra' Recycling Module               | 'Recycling'| 221,760| 0.14333 | 144 'Recyclables' | 27.72 `Metal`| 19.3%<sup>[1](#footnote-1)</sup> |
+| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 `MetallicOre`| 0.26 `Metal` | 4.0% |
+| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 108 `MetallicOre`| 4.39 `Metal` | 4.1% |
+| 'Tundra' Recycling Module               | 'Recycling'| 221,760| 0.14333 | 144 `Recyclables` | 27.72 `Metal`| 19.3%<sup>[1](#footnote-1)</sup> |
 
 ---
 
@@ -110,9 +110,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ##Polymers
 | Part                                    | Module   | :zap:  | :gear:  | Input            | Output          | Ratio  | 
 |:----------------------------------------|:---------|:------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer  |  6,732 | 0.00167 | 6.48 'Substrate` | 0.26 'Polymers' | 4.0%   |
+| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer  |  6,732 | 0.00167 | 6.48 `Substrate` | 0.26 `Polymers` | 4.0%   |
 | 'Tundra' Industrial Refinery            | Polymers |114,192 | 0.1433  | 108 `Substrate`  | 4.39 `Polymers` | 4.1%   |
-| 'Tundra' Recycling Module               | Recycling|221,760 | 0.1433  |144 `Recyclables` | 27.72 `Polymers`| 19.3%  |
+| 'Tundra' Recycling Module               | Recycling|221,760 | 0.1433  |144 `Recyclables` | 27.72 `Polymers`| 19.3%<sup>[1](#footnote-1)</sup>  |
 
 ---
 
