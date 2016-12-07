@@ -89,7 +89,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | Part                                    | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
 |:----------------------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
 | 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 'MetallicOre'| 0.26 'Metal` | 4.0% |
-| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 6.48 'MetallicOre'| 0.26 `Metal` | 4.1% |
+| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 108 'MetallicOre'| 4.39 `Metal` | 4.1% |
 | 'Tundra' Recycling Module               | 'Recycling'| 221,760| 0.14333 | 144 'Recyclables' | 27.72 `Metal`| 19.3%<sup>[1](#footnote-1)</sup> |
 
 ---
