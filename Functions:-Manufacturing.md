@@ -16,7 +16,7 @@ The sections below show, buy resource, the parts that can produce each resource.
 
 > 29.7 / 29.843 = 99.5%
 
-> This can be thought of as taking cardboard `MaterialKits` to package some fruit snacks ('Organics`) and disco CDs (`SpecializedParts`) into a nice package that makes the place seem more like home.  Not much is wasted in this case.
+> This can be thought of as taking cardboard and tape (`MaterialKits`) to package some fruit snacks (`Organics`) and disco music on a MP3 player (`SpecializedParts`) into a nice package that makes the place seem more like home.  Not much is wasted in this case, maybe some scraps of cutout cardboard, or some extra tape, because Jeb likes playing with it.
 
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
@@ -31,9 +31,6 @@ The resources that can be manufactured are:
 * [Silicon](#silicon)
 * [SpecializedParts](#specializedparts)
 * [Water](#water)
-
-
-
 
 ---
 
