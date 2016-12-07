@@ -119,9 +119,15 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 ##Silicon
 
+| Part                         | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
+|:-----------------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
+| 'Tundra' Industrial Refinery |  Silicon | 114,192 | 0.1433  | 1,080 `Silicate` | 4.39 `Silicon`  | 0.4% |
+
 ---
 
 ##SpecializedParts
+| Part                         | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
+|:-----------------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
 
 ---
 
