@@ -125,14 +125,21 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ---
 
 ##SpecializedParts
-| Part                         | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
-|:-----------------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
+
+| Part                   | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
+|:-----------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
+|'Tundra' Assembly Plant | SpecializedParts | 81,792 | 0.1433 | 5.11 `RefinedExotics` + 36 `Silicon` | 25.56 `SpecializedParts` | 62.2% |
 
 ---
 
 ##Water
+| Part                                | Module     | :zap:   | :gear:  | Input            | Output          | Ratio  | 
+|:------------------------------------|:-----------|:-------:|:-------:|:----------------:|:---------------:|:------:|
+| 'Tundra' Agriculture Support Module | Water(Hyd) | 107,712 | 0.1433  | 108 `Hydrates`   | 1.63167 `Water` | 1.5% |
+| 'Tundra' Agriculture Support Module | Water(Kar) | 114,192 | 0.1433  | 108 `Karbonite`  | 4.39 `Water`    | 4.1% |
+| 'Tundra' Agriculture Support Module | Water(Ore) | 114,192 | 0.1433  | 108 `Ore`        | 4.39 `Water`    | 4.1% |
 
-
+===
 
 ###Footnotes
 <a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
