@@ -10,6 +10,12 @@ The sections below show, buy resource, the parts that can produce each resource.
 
 > 0.26 / 6.48 = 4%
 
+> For another example, the Tundra Assembly plant uses 17.82 `Organics`, 5.94 `SpecializedParts`, and 5.94 `MaterialKits`  to produce 29.7 `ColonySupplies`
+
+> 17.82 + 5.94 + 5.94 = 29.843 resources input
+
+> 29.7 / 29.843 = 99.5%
+
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
 * [ColonySupplies](#colonysupplies)
@@ -42,8 +48,7 @@ The resources that can be manufactured are:
 ##ColonySupplies
 | Part                                    | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
 |:----------------------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer   | 6,732 | 0.00167 | 6.48 `Substrate` | 0.26 `Chemicals` | 4% | 
-
+| 'Tundra' Assembly Plant            | ColonySupplies | 59,400| 0.14333 | 17.82 `Organics` + 5.94 `SpecializedParts` + 5.94 `MaterialKits` | 29.7 `ColonySupplies` | 99.5% |
 ---
 
 ##ElectricCharge
