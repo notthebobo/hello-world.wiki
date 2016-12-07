@@ -58,12 +58,12 @@ The resources that can be manufactured are:
 
 Intended for initial, small bases as the output is low.  Units are shown per hour.
 
-| Part | Module        | Input Resource | Output Resource | Ratio (Output / Input)  | EC    | Machinery | 
-|:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
-| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(G) | `Gypsum`       | `Fertilizer`    | 0.78 / 5.76 = 10.1%     | 6,336 | 0.00167   | 
-| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(M) | `Minerals`     | `Fertilizer`    | 0.26 / 6.48 = 4%        | 6,336 | 0.00167   | 
-|'Tundra' Agriculture Support Module | Fertilizer(G) | `Gypsum`   | 9.79 / 108 = 9.1% | 107,712 | 0.1433 |
-|'Tundra' Agriculture Support Module | Fertilizer(G) | `Minerals` | 4.39 / 108 = 4.1% | 114,192 | 0.1433 | 
+| Part                                    | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
+|:----------------------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
+| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(G) | 6,336 | 0.00167 | 5.76 `Gypsum`   | 0.78 `Fertilizer` | 10.1% |  
+| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(M) | 6,732 | 0.00167 | 6.48 `Minerals` | 6.48 `Fertilizer` | 4.0% |  
+|'Tundra' Agriculture Support Module | Fertilizer(G) | 107,712 | 0.1433 | 108 `Gypsum`   | 9.79 `Fertilizer` | 9.1% |
+|'Tundra' Agriculture Support Module | Fertilizer(G) | 114,192 | 0.1433 | 108 `Minerals` | 4.39 `Fertilizer` | 4.1% |
 
 ---
 
