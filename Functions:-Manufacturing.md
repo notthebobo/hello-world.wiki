@@ -40,7 +40,7 @@ The resources that can be manufactured are:
 |:----------------------------------------|:----------|:-------:|:-------:|:----------------:|:----------------:|:------:|
 | 'Ranger' Smelt-O-Matic Portable Smelter | Chemicals | 6,732   | 0.00167 | 6.48 `Minerals`  | 0.26 `Chemicals` | 4.0% | 
 | 'Tundra' Industrial Refinery            | Chemicals | 114,192 | 0.14333 | 108 `Minerals`   | 4.39 `Chemicals` | 4.1% |
-| 'Tundra' Recycling Module               | Recycling | 221,760 | 0.14333 | 144 `Recyclables`| 27.72 `Chemicals`| 19.3% |
+| 'Tundra' Recycling Module               | Recycling | 221,760 | 0.14333 | 144 `Recyclables`| 27.72 `Chemicals`| 19.3%<sup>[1](#footnote-1)</sup> |
 
 ---
 
@@ -69,17 +69,21 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 ##Machinery
 
+| Part                        | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
+|:----------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
+| MKS 'Tundra' Assembly Plant | Machinery | 59,400| 0.14333 | 5.84 `SpecializedParts` + 23.76 `MaterialKits` | 29.7 `Machinery` | 99.9% |
+
 ---
 
 ##Metal
 
-Intended for initial, small bases as the output is low.  Units are shown per hour.
+| Part                                    | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
+|:----------------------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 'MetallicOre'| 0.26 'Metal` | 4.0% |
+| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 6.48 'MetallicOre'| 0.26 `Metal` | 4.1% |
+| 'Tundra' Recycling Module               | 'Recycling'| 221,769| 0.14333 | 144 'Recyclables' | 27.72 `Metal`| 19.3%<sup>[1](#footnote-1)</sup> |
 
-| Part | Module        | Input Resource | Output Resource | Ratio (Output / Input)  | EC    | Machinery | 
-|:-----|:--------------|:---------------|:----------------|:-----------------------:|------:|----------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'    | 'MetallicOre'  | 'Metal'         | 0.26 / 6.48 = 4%        | 6,732 | 0.00167   | 
-| 'Tundra' Industrial Refinery | 'Metals'    | 'MetallicOre' | `Metal ` | 0.26 / 6.48 = 4.1% | 114,192 | 0.1433 |
-| 'Tundra' Recycling Module    | 'Recycling' | 'Recyclables' | `Metal ` | 144 / 0.26 = 19.3  | 221,769 | 0.1433 |
+
 
 ---
 
@@ -109,4 +113,5 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ##Water
 
 
+<<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
 **TBD - Look at KSPedia Parts & Supplies Manufacturing and Resource Processing pages for additional content**
