@@ -2,9 +2,12 @@ One of the key strategies of the mod is determining whether your base will be re
 
 There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions: Mining]] while others must be manufactured.  Most parts have converters that only only produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
 
-:zap`ElectricCharge` is a special case in that it is stock resource.  It uses parts dedicated specifically to managing it's resource chain.
+:zap:`ElectricCharge` is a special case in that it is stock resource.  It uses parts dedicated specifically to managing it's resource chain.
 
 The sections below show, buy resource, the parts that can produce each resource.  It lists the input resources, :zap:`ElectricCharge`, and :gear:`Machinery' required per hour, along with their efficiency, calculated as the output divided by the input.
+
+> For example, if Ranger Portable Smelter converts 6.48 `Substrate` into 0.26 `Chemicals` per hour
+> 0.26 / 6.48 = 4%
 
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
