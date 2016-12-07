@@ -1,22 +1,22 @@
 One of the key strategies of the mod is determining whether your base will be resupplied externally or provide for its own needs by manufacturing resources.
 
-There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions: Mining]] while others must be manufactured.  Most parts have converters that only only produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
+There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions: Mining]] while others must be manufactured.  Most parts have converters that only  produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
 
-:zap:`ElectricCharge` is a special case in that it is stock resource.  It uses parts dedicated specifically to managing it's resource chain.
+:zap:`ElectricCharge` is a special case in that it is stock resource.  MKS provides parts dedicated specifically to managing the resource chain for its [[reactors | Parts: Reactors]].
 
-The sections below show, buy resource, the parts that can produce each resource.  It lists the input resources, :zap:`ElectricCharge`, and :gear:`Machinery' required per hour, along with their efficiency, calculated as the output divided by the input.
+The sections below show the parts that can produce each resource.  The tables list for each converter the required :zap:`ElectricCharge`, :gear:`Machinery', input resources, and output resource required per hour, along with their efficiency, calculated as the amount of output resource divided by the sum of the input resources.
 
-> For example, if Ranger Portable Smelter converts 6.48 `Substrate` into 0.26 `Chemicals` per hour
+> For example, Ranger Portable Smelter converts 6.48 `Substrate` into 0.26 `Chemicals` per hour
 
 > 0.26 / 6.48 = 4%
 
-> For another example, the Tundra Assembly plant uses 17.82 `Organics`, 5.94 `SpecializedParts`, and 5.94 `MaterialKits`  to produce 29.7 `ColonySupplies`
+> As another example, the Tundra Assembly plant uses 17.82 `Organics`, 5.94 `SpecializedParts`, and 5.94 `MaterialKits`  to produce 29.7 `ColonySupplies`
 
 > 17.82 + 5.94 + 5.94 = 29.843 resources input
 
-> 29.7 / 29.843 = 99.5%
+> 29.7 output / 29.843 input = 99.5%
 
-> This can be thought of as taking cardboard and tape (`MaterialKits`) to package some fruit snacks (`Organics`) and disco music on a MP3 player (`SpecializedParts`) into a nice package that makes the place seem more like home.  Not much is wasted in this case, maybe some scraps of cutout cardboard, or some extra tape, because Jeb likes playing with it.
+> This can be thought of as taking cardboard and tape (`MaterialKits`) to package some fruit snacks (`Organics`) and disco music on a MP3 player (`SpecializedParts`) into a nice package that makes the place seem more like home.  Not much is wasted in this case, maybe some scraps of cutout cardboard, or some wasted tape (because Jeb likes playing with it).
 
 The resources that can be manufactured are:
 * [Chemicals](#chemicals)
