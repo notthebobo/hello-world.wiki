@@ -1,3 +1,5 @@
+**TBD - Look at [KSPedia](https://github.com/dboi88/USI-MKS-KSPedia) Parts & Supplies Manufacturing and Resource Processing pages to see if any additional content needs to be added**
+
 One of the key strategies of the mod is determining whether your base will be resupplied externally or provide for its own needs by manufacturing resources.
 
 There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions: Mining]] while others must be manufactured.  Most parts have converters that only  produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
@@ -83,11 +85,13 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 6.48 'MetallicOre'| 0.26 `Metal` | 4.1% |
 | 'Tundra' Recycling Module               | 'Recycling'| 221,769| 0.14333 | 144 'Recyclables' | 27.72 `Metal`| 19.3%<sup>[1](#footnote-1)</sup> |
 
-
-
 ---
 
 ##MaterialKits
+
+| Part                                   | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
+|:---------------------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
+| 'Tundra' Assembly Plant                |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 'Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 99.5% |
 
 ---
 
@@ -113,5 +117,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ##Water
 
 
-<<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
-**TBD - Look at KSPedia Parts & Supplies Manufacturing and Resource Processing pages for additional content**
+
+###Footnotes
+<\<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module actually produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
