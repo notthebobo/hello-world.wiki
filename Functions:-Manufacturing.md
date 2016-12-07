@@ -45,9 +45,10 @@ The resources that can be manufactured are:
 ---
 
 ##ColonySupplies
-| Part                                    | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
-|:----------------------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| 'Tundra' Assembly Plant            | ColonySupplies | 59,400| 0.14333 | 17.82 `Organics` + 5.94 `SpecializedParts` + 5.94 `MaterialKits` | 29.7 `ColonySupplies` | 99.5% |
+| Part                    | Module         | :zap: | :gear:  | Input            | Output           | Ratio  | 
+|:------------------------|:---------------|:-----:|:-------:|:----------------:|:----------------:|:------:|
+| 'Tundra' Assembly Plant | ColonySupplies | 59,400| 0.14333 | 17.82 `Organics` + 5.94 `SpecializedParts` + 5.94 `MaterialKits` | 29.7 `ColonySupplies` | 100% |
+
 ---
 
 ##ElectricCharge
@@ -60,8 +61,8 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                                    | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
 |:----------------------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(G) | 6,336 | 0.00167 | 5.76 `Gypsum`   | 0.78 `Fertilizer` | 10.1% |  
-| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(M) | 6,732 | 0.00167 | 6.48 `Minerals` | 6.48 `Fertilizer` | 4.0% |  
+| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(G) | 6,336 | 0.00167 | 5.76 `Gypsum`   | 0.58 `Fertilizer` | 10.1% |  
+| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(M) | 6,732 | 0.00167 | 6.48 `Minerals` | 0.26 `Fertilizer` | 4.0% |  
 |'Tundra' Agriculture Support Module | Fertilizer(G) | 107,712 | 0.1433 | 108 `Gypsum`   | 9.79 `Fertilizer` | 9.1% |
 |'Tundra' Agriculture Support Module | Fertilizer(G) | 114,192 | 0.1433 | 108 `Minerals` | 4.39 `Fertilizer` | 4.1% |
 
@@ -71,7 +72,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                        | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
 |:----------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| MKS 'Tundra' Assembly Plant | Machinery | 59,400| 0.14333 | 5.84 `SpecializedParts` + 23.76 `MaterialKits` | 29.7 `Machinery` | 99.9% |
+| MKS 'Tundra' Assembly Plant | Machinery | 59,400| 0.14333 | 5.94 `SpecializedParts` + 23.76 `MaterialKits` | 29.7 `Machinery` | 100% |
 
 ---
 
@@ -79,7 +80,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                     | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
 |:-------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
-| 'Tundra' Assembly Plant  |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 'Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 99.5% |
+| 'Tundra' Assembly Plant  |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 'Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 100% |
 
 ---
 
