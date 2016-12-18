@@ -28,9 +28,9 @@ Warehousing          | X |   |   |   |   |   |   |   |   |   | X |
 Planetary Logistics  | X |   |   |   |   |   |   |   |   |   | X |
 Drilling             |   | X |   | X |   |   |   |   |   |   |   |
 Sifters              |   | X |   |   |   |   |   | X |   |   |   |
-Non-life support converters (everything from fabricators to refineries to nuclear fuel processors)  |   | X |   |   | X |   |   |   |   |   |   |
-Greenhouses (Agroponics and Cultivation) |   |   | X |   |   |   |  | X |   |   |   |
-Agriculture modules (the high end organics stuff) |   |   | X |   |   |   |   |   | X |   |   |
+Non-life support converters<sup>[2](#note2)</sup>|   | X |   |   | X |   |   |   |   |   |   |
+Greenhouses<sup>[3](#note3)</sup>|   |   | X |   |   |   |  | X |   |   |   |
+Agriculture modules <sup>[4](#note4)</sup> |   |   | X |   |   |   |   |   | X |   |   |
 Repair stuff and attach stuff with KAS |   |   |   |   |   | X |   |   |   |   |   |
 Disassembly and EVA refueling |   | X |   |   |   |   |   |   |   |   |   |
 Med Bays |   |   | X |   |   |   |   |   |   | X |   |
@@ -56,5 +56,7 @@ Quartermaster | X | X |  |  |  |  |  |  |  |  |
 
 ##Notes
 <a name="note2"><sup>2</sup>Including fabricators, refineries, nuclear fuel processors, etc
+
 <a name="note3"><sup>3</sup>Agroponics and Cultivation
+
 <a name="note4"><sup>4</sup>Tthe high end organics stuff
