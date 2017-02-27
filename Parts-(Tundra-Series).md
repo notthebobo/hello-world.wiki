@@ -26,9 +26,9 @@ The [Life Support](#life-support) modules work the the USI-LS mod to provide `Su
 3. [Habitation Ring](#mks-tundra-habitation-ring)  
 
 [Manufacturing](#manufacturing) modules are used to convert one or more resources into another one.  
-1. [Assembly Plant](#mks-tundra-assembly-plant)
+1. [Assembly Plant](#mks-tundra-assembly-plant)  
 2. [Industrial Refinery](#mks-tundra-industrial-refinery)  
-3. [Industrial Regolith Sifter](mks-tundra-industrial-regolith-sifter)  
+3. [Industrial Regolith Sifter](#mks-tundra-industrial-regolith-sifter)  
 4. [Mobile Workshop](#mks-tundra-mobile-workshop)  
 
 * The two [Career](#career) modules are associated with the status of our Kerbals
