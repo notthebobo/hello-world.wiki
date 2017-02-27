@@ -31,11 +31,11 @@ The [Life Support](#life-support) modules work the the USI-LS mod to provide `Su
 3. [Industrial Regolith Sifter](#mks-tundra-industrial-regolith-sifter)  
 4. [Mobile Workshop](#mks-tundra-mobile-workshop)  
 
-* The two [Career](#career) modules are associated with the status of our Kerbals
+The two [Career](#career) modules are associated with the status of our Kerbals  
 1. [Training Akademy](#mks-tundra-training-akademy)  
 2. [MedicalBay](#mks-tundra-medical-bay)  
 
-* [Power](#power) modules produce `ElectricCharge` or the materials required to produce it.
+[Power](#power) modules produce `ElectricCharge` or the materials required to produce it.  
 1. [Nuclear Fuel Plant](#mks-tundra-nuclear-fuel-plant)  
 2. [Power Distribution Unit](#mks-tundra-power-distribution-unit)  
 
