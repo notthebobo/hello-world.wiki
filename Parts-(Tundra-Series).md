@@ -8,7 +8,7 @@ The parts can be divided into several general categories:
 [Construction](#construction) contains parts for connecting other parts together, including:  
 1. [Adapters](#mks-tundra-adapters)  
 2. [Airlocks](#mks-tundra-airlocks)  
-3. [Hubs](#mks-tundra-25m-Hub)  
+3. [Hubs](#mks-tundra-25m-hub)  
 4. [Trusses](#mks-tundra-trusses)  
 5. [Multihub](#mks-tundra-multihub)  
 
