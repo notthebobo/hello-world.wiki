@@ -393,9 +393,9 @@ Resource           | Deflated Max | Inflated Max   |
 Raw Materials-1 (Metallic Ore, Substrate, Minerals, Water) | 17.5 each | 1750 each |
 Refined Goods (chemicals, Polymers, Metals) | 23 each | 2300 each |
 Equipment (Machinery, Recyclables, Material Kits) | 23 each | 2300 each |
-Refueling-1 (Liquid Fuels, Oxidizer, Karbonite ) | 23 each | 2300 each |
-Refueling-2 (Monopropellant, Solid fuel, Lqd Hydrogen | 23 each | 2300 each |
-Supplies (Supplies Mulch, fertilizer | 23 each | 2300 each |
+Refueling-1 (Liquid Fuels, Oxidizer, Karbonite ) | 4.6 each for Liquid Fuel and Oxidizer, 23 for Karbonite | 460 each for Liquid Fuel and Oxidizer, 2300 for Karbonite |
+Refueling-2 (Monopropellant, Solid fuel, Lqd Hydrogen | 4.6 each for Monopropellant and Solid Fuel, 23 for Lqd Hydrogen | 460 each for Monopropellant and Solid Fuel, 2300 for Lqd Hydrogen |
+Supplies (Supplies, Mulch, Fertilizer | 17.5 each for Supplies and Mulch, 35 for Fertilizer | 1750 each for Supplies and Mulch, 3500 for Fertilizer |
 Agriculture (Gypsum, Hydrates, Dirt) | 23 each | 2300 each |
 Raw Materials-2 (Ore, Uraninite)  | 35 each | 3500 each |
 Exotic Resources (Rare Metals, Exotic Minerals, Refined Exotics) | 23 each | 2300 each |
