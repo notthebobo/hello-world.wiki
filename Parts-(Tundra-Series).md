@@ -30,6 +30,7 @@ The [Life Support](#life-support) modules work the the USI-LS mod to provide `Su
 2. [Industrial Refinery](#mks-tundra-industrial-refinery)  
 3. [Industrial Regolith Sifter](#mks-tundra-industrial-regolith-sifter)  
 4. [Mobile Workshop](#mks-tundra-mobile-workshop)  
+5. [Inflatable Storage Module (ISM)](#mks-tundra-inflatable-storage-module-ism)
 
 The two [Career](#career) modules are associated with the status of our Kerbals  
 1. [Training Akademy](#mks-tundra-training-akademy)  
@@ -376,7 +377,7 @@ Resource           | Default | Max   |
 `ReplacementParts` | 0       | 200   |
 `SpecializedParts` | 0       | 200   |
 
-### MKS Tundra Inflatable Storage Module
+### MKS Tundra Inflatable Storage Module (ISM)
 _Need Picture_
 
 >An expandable module that can be configured to store a variety of resources.  
