@@ -21,7 +21,7 @@ The [Life Support](#life-support) modules work the the USI-LS mod to provide `Su
 6. [Recycling Module](#mks-tundra-recycling-module)  
 
 [Habitation](#habitation) modules expand the time Kerbals can stay away from Kerbin  
-1. [Habitation Modules](#habitation-modules)  
+1. [Kerbitat Modules](#kerbitat-modules)  
 2. [Expandable Habitats](#mks-tundra-expandable-habitats)  
 3. [Habitation Ring](#mks-tundra-habitation-ring)  
 
@@ -243,10 +243,12 @@ Resource           | Default | Max   |
 ## Habitation
 Habitation modules increase the time a Kerbal can stay away from Kerbin without dire effects.
 
-### Habitation Modules
+### Kerbitat Modules
 ![Kerbitat250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
 ![kerbitat375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
 >Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are willing to stay off-world.
+
+In addition to providing [Life Support](##mks-tundra-kerbitat) capabilities, Kerbitats provide a living space.
 
 ### MKS Tundra Expandable Habitats
 ![TundraExpanded2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
