@@ -376,6 +376,33 @@ Resource           | Default | Max   |
 `ReplacementParts` | 0       | 200   |
 `SpecializedParts` | 0       | 200   |
 
+### MKS Tundra Inflatable Storage Module
+_Need Picture_
+
+>An expandable module that can be configured to store a variety of resources.  
+
+ Cost   | Mass (T) |
+-------:|---------:|
+ 10,000 | 0.75     |
+
+The following resources may be stored in this module:
+
+Resource           | Deflated Max | Inflated Max   |
+:------------------|--------:|------:|
+Raw Materials-1 (Metallic Ore, Substrate, Minerals, Water) | 17.5 each | 1750 each |
+Refined Goods (chemicals, Polymers, Metals) | 23 each | 2300 each |
+Equipment (Machinery, Recyclables, Material Kits) | 23 each | 2300 each |
+Refueling-1 (Liquid Fuels, Oxidizer, Karbonite ) | 23 each | 2300 each |
+Refueling-2 (Monopropellant, Solid fuel, Lqd Hydrogen | 23 each | 2300 each |
+Supplies (Supplies Mulch, fertilizer | 23 each | 2300 each |
+Agriculture (Gypsum, Hydrates, Dirt) | 23 each | 2300 each |
+Raw Materials-2 (Ore, Uraninite)  | 35 each | 3500 each |
+Exotic Resources (Rare Metals, Exotic Minerals, Refined Exotics) | 23 each | 2300 each |
+Advanced Parts (Silicates, Silicon, Specialized Parts) | 23 each | 2300 each |
+Advanced Supplies (Colony Supplies, Organics) | 35 each | 3500 each |
+
+
+
 ---
 
 ## Career
