@@ -1,7 +1,6 @@
-Size  | Cost | Mass (T) |
------:|-----:|:--------:|
-2.5m  | 500  | 0.05     |
-3.75m | 500  | 0.05     |
+# Organics
+
+_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.9.0_
 
 Part | Variant | EC | Fertilizer | Substrate | Dirt | Organics Produced Per Bay/Config | Efficiency |
 :----|:-------:|---:|-----------:|----------:|-----:|---------------------------------:|-----------:|
