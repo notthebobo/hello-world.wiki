@@ -6,7 +6,7 @@ All units are shown per Second.
 
 Part | Variant | EC | Fertilizer | Substrate | Dirt | Organics Produced Per Bay/Config | Efficiency |
 :----|:-------:|---:|-----------:|----------:|-----:|---------------------------------:|-----------:|
-MKS 'Tundra' Agricultural Module (2.5m)|Agriculture (S)|8.57|0.0000148148148148148|0.00375|0.00375||0.00045|0.0598817151306062|
+MKS 'Tundra' Agricultural Module (2.5m)|Agriculture (S)|8.57|0|0.00375|0.00375||0.00045|0.0598817151306062|
 MKS 'Tundra' Agricultural Module (2.5m)|Agriculture (D)|9.06||0.00415||0.00415|0.0000828703703703704|0.00998438197233378|
 MKS 'Tundra' Agricultural Module (3.75m)|Agriculture (S)|14.96|0.0000263888888888889|0.00655|0.00655||0.000786111111111111|0.0598878425563432|
 MKS 'Tundra' Agricultural Module (3.75m)|Agriculture (D)|15.71|0.0000143518518518519|0.0072||0.0072|0.000144444444444444|0.0100208768267223|
