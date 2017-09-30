@@ -1,6 +1,10 @@
+Size  | Cost | Mass (T) |
+-----:|-----:|:--------:|
+2.5m  | 500  | 0.05     |
+3.75m | 500  | 0.05     |
 
 Part | Variant | EC | Fertilizer | Substrate | Dirt | Organics Produced Per Bay/Config | Efficiency |
-:----|:-------:|---:|-----------:|----------:|-----:|---------------------------------:|-----------:|"
+:----|:-------:|---:|-----------:|----------:|-----:|---------------------------------:|-----------:|
 MKS 'Tundra' Agricultural Module (2.5m)|Agriculture (S)|185112|0.32|81|81||9.72|0.0598817151306062|
 MKS 'Tundra' Agricultural Module (2.5m)|Agriculture (D)|195696||89.64||89.64|1.79|0.00998438197233378|
 MKS 'Tundra' Agricultural Module (3.75m)|Agriculture (S)|323136|0.57|141.48|141.48||16.98|0.0598878425563433|
