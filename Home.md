@@ -19,6 +19,27 @@ A break out of all the resource conversions is also available as a set of [Googl
 ![](http://i.imgur.com/jaRYfTD.png)
 
 ## Resources Description
+| Resource          | Mass     | Value  | Description
+|-------------------|----------|-------:|:-----------------
+| `Dirt`              | 0.001600 | 0.30   | Miscellaneous junk mined from the ground. Used to grow `Supplies` or `Organics`; or sifted to extract low quantities of all other mineable resources, based on planetary average availability.
+| `Gypsum`            | 0.005500 | 0.01   | A raw material that can be mined. Crushed to produce `Fertilizer`.
+| `Hydrates`          | 0.001500 | 0.50   | A raw material that can be mined. Processed into `Water`.
+| `Karbonite`         | 0.002500 | 0.32   | A raw material that can be mined. Primarily used in the Karbonite mod to produce fuel. Can also be processed into `Water`.
+| `Metallic Ore`      | 0.005500 | 1.76   | A raw material mined from the ground. Used to produce `Metals`.
+| `Minerals`          | 0.002700 | 0.80   | A raw material mined from the ground. Used to produce `Chemicals`.
+| `RareMetals`        | 0.007800 | 140.00 | A raw material that can be mined. A component of `RefinedExotics`.
+| `Silicates`         | 0.000250 | 0.01   | A raw material that can be mined. Used to produce `Silicon`.
+| `Substrate`         | 0.001600 | 0.30   | A raw material that can be mined. Used to produce `Polymers`, or as a component of `Supplies` and `Organics`.
+| `Uraninite`         | 0.007500 | 0.70   | A raw material that can be mined. Centrifuged into `EnrichedUranium`.
+| `Water`             | 0.001000 | 0.00   | A raw material that can be mined, or produced from `Hydrates`. Used to grow `Supplies` and `Organics`. Can also be used in high-efficiency recyclers to greatly reduce the `Supplies` that Kerbals consume. Can be split in the ISRU into `LqdHydrogen` and `Oxidizer`.
+
+### Raw Resources
+
+### Processed Resources
+
+### Manufactured Resources
+
+### Waste Resources
 
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
