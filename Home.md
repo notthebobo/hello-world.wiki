@@ -21,10 +21,10 @@ A break out of all the resource conversions is also available as a set of [Googl
 ## Resources Description
 The MKS resources are separated below by how they are obtained.
 
-* [Raw Resources](#raw-resources) that can be mined or obtained from Resource Nodes
-* [Processed Resources](#processed-resources) that are made from a raw material
-* [Manufactured Resources](#manufactured-resources) that are made from more than one raw or processed resource
-* [Waste Resources](#waste-resources) that are produced as a waste by-product from a converter
+* [Raw Resources](#raw-resources) can be mined or obtained from a Resource Node
+* [Processed Resources](#processed-resources) are made from a raw resource
+* [Manufactured Resources](#manufactured-resources) are made from more than one raw or processed resource
+* [Waste Resources](#waste-resources) are produced as a waste by-product from a converter
 
 ### Raw Resources
 
