@@ -28,6 +28,8 @@ The MKS resources are separated below by how they are obtained.
 
 ### Raw Resources
 
+Raw resources can be obtained directly from the environment with a drill or sifter.
+
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
 | `Dirt`              | 0.001600 | 0.30   | Miscellaneous junk mined from the ground. Used to grow `Supplies` or `Organics`; or sifted to extract low quantities of all other mineable resources, based on planetary average availability.
@@ -45,6 +47,8 @@ The MKS resources are separated below by how they are obtained.
 
 ### Processed Resources
 
+Processed resources are made from a single raw material, in a Material Processing Unit (MPU), Extractor, Smelter, the Agricultural Support Module, or Refinery.
+
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
 | `Chemicals`         | 0.002500 | 16.00  | Produced from `Minerals`. A component of `MaterialKits` and `RefinedExotics`.
@@ -58,6 +62,8 @@ The MKS resources are separated below by how they are obtained.
 
 ### Manufactured Resources
 
+Manufactured resources are made by combining one or more Raw, Processed, or other Manufactured resources into a new one. This is done with the Tundra Assembly Plant, Tundra Mobile Workshop, or Inflatable Workshop.
+
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
 | `ColonySupplies`    | 0.001556 | 15.00  | Represents medical supplies, recreational materials, and luxury goods. Produced from `MaterialKits`, `SpecializedParts`, and `Organics`. Expended to lengthen or reset the habitation timers of kerbals.
@@ -69,6 +75,8 @@ The MKS resources are separated below by how they are obtained.
 | `Supplies`          | 0.001556 | 15.00  | Represents the food, water, and oxygen that Kerbals require. If USI Life Support is installed, Kerbals will consume `Supplies` and produce `Mulch` as waste. Produced from `Mulch` and `Fertilizer`; or from `Fertilizer`, `Water`, and either `Dirt` or `Substrate`.
 
 ### Waste Resources
+
+The waste resources can be re-processed into their original forms using the Agroponics units for Mulch, Nuclear Fuel Plant for Tundra Depleted Uranium, and Tundra Recycling Module for Recyclables.
 
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
