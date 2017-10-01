@@ -28,6 +28,7 @@ A break out of all the resource conversions is also available as a set of [Googl
 | `Metallic Ore`      | 0.005500 | 1.76   | A raw material mined from the ground. Used to produce `Metals`.
 | `Minerals`          | 0.002700 | 0.80   | A raw material mined from the ground. Used to produce `Chemicals`.
 | `RareMetals`        | 0.007800 | 140.00 | A raw material that can be mined. A component of `RefinedExotics`.
+| `ExoticMinerals`    | 0.002500 | 160.00 | A raw material that can be mined. A component of `RefinedExotics`.
 | `Silicates`         | 0.000250 | 0.01   | A raw material that can be mined. Used to produce `Silicon`.
 | `Substrate`         | 0.001600 | 0.30   | A raw material that can be mined. Used to produce `Polymers`, or as a component of `Supplies` and `Organics`.
 | `Uraninite`         | 0.007500 | 0.70   | A raw material that can be mined. Centrifuged into `EnrichedUranium`.
