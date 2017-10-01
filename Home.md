@@ -19,6 +19,12 @@ A break out of all the resource conversions is also available as a set of [Googl
 ![](http://i.imgur.com/jaRYfTD.png)
 
 ## Resources Description
+The MKS resources are separated below by how they are obtained.
+
+* [Raw Resources](#raw-resources) that can be mined or obtained from Resource Nodes
+* [Processed](#processed-resources) that are processed by from a raw material
+* [Manufactured Resources](#manufactured-resources) that are made from more than one raw or processed resource
+* [Waste Resources](#waste resources) that are produced as a waste by-product from a converter
 
 ### Raw Resources
 
@@ -47,7 +53,6 @@ A break out of all the resource conversions is also available as a set of [Googl
 | `LqdHydrogen`       | 0.000071 | 0.04   | A type of fuel used by the mods [CryoEngines](http://forum.kerbalspaceprogram.com/index.php?/topic/106089-121-cryogenic-engines-high-isp-chemical-rockets-nov-18-various-fixes/) and [KerbalAtomics](http://forum.kerbalspaceprogram.com/index.php?/topic/130503-121-kerbal-atomics-fancy-nuclear-engines-nov-18-various-fixes/). See those mods for details on cryogenic storage. MKS includes several [Kontainers | Parts: Kontainers] that can be used as cryogenic storage if CryoTanks is installed; it also adds an option to the ISRU converter to split `Water` into `LqdHydrogen` and `Oxidizer`.
 | `Metals`            | 0.007800 | 14.24  | Produced from `MetallicOre`. A component of `MaterialKits`.
 | `Polymers`          | 0.001040 | 8.00   | Produced from Substrate. Used to produce `MaterialKits`.
-| `RefinedExotics`    | 0.005200 | 250.00 | Produced from `Chemicals`, `ExoticMinerals`, and `RareMetals`. A component of `SpecializedParts`.
 | `Silicon`           | 0.000233 | 0.02   | Produced from Silicates. A component of `SpecializedParts`.
 | `Water`             | 0.001000 | 0.00   | A raw material that can be mined, or produced from `Hydrates`. Used to grow `Supplies` and `Organics`. Can also be used in high-efficiency recyclers to greatly reduce the `Supplies` that Kerbals consume. Can be split in the ISRU into `LqdHydrogen` and `Oxidizer`.
 
@@ -59,6 +64,7 @@ A break out of all the resource conversions is also available as a set of [Googl
 | `Machinery`         | 0.003780 | 15.80  | Most modules must be filled with `Machinery` to operate at full efficiency; filling them partially with `Machinery` will result in partial efficiency. Those modules slowly consume their `Machinery`, producing `Recyclables` as a waste product. Produced from `MaterialKits` and `SpecializedParts`.
 | `Material Kits`     | 0.001000 | 2.00   | Produced from `Chemicals`, `Metals`, and `Polymers`. A component of `ColonySupplies` and `Machinery`. If ExtraplanetaryLaunchpads is installed with MKS, `MaterialKits` are the primary component of vessels constructed off-world.
 | `Organics`          | 0.001000 | 0.50   | Advanced crops. Produced from `Fertilizer`, `Water`, and either `Substrate` or `Dirt`; note that a small amount of `Organics` is required as a "seed crop." A component of `ColonySupplies`.
+| `RefinedExotics`    | 0.005200 | 250.00 | Produced from `Chemicals`, `ExoticMinerals`, and `RareMetals`. A component of `SpecializedParts`.
 | `SpecializedParts` | 0.003780 | 32.00  | Advanced electronics. Produced from `RefinedExotics` and `Silicon`. A component of `ColonySupplies` and `Machinery`. If Extraplanetary Launchpads is installed with MKS, `SpecializedParts` are a secondary component of vessels constructed off-world.
 | `Supplies`          | 0.001556 | 15.00  | Represents the food, water, and oxygen that Kerbals require. If USI Life Support is installed, Kerbals will consume `Supplies` and produce `Mulch` as waste. Produced from `Mulch` and `Fertilizer`; or from `Fertilizer`, `Water`, and either `Dirt` or `Substrate`.
 
