@@ -67,4 +67,4 @@ The formula for the winning solution above is
 
 Using the two-can-one-cupola configuration above, the Kerbals will start with 3,975 kerbal-days of Hab time and Home time. Home time will decrease by 3450 kerbal-days over the course of the mission.
 
-If the mission plan calls for a separate lander, note that the lander will need to provide enough Hab time to carry the kerbals down to the surface and return to the main ship in orbit. Home time will be unaffected by the time spent on the lander. Hab time will reset upon returning to the main ship.
+If the mission plan calls for a separate lander, note that the lander will need to provide enough Hab time to carry the Kerbals down to the surface and return to the main ship in orbit. Home time will be unaffected by the time spent on the lander. Hab time will reset upon returning to the main ship.
