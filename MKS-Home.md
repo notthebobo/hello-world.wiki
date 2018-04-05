@@ -1,5 +1,7 @@
 # MKS: USI Modular Kolonization Systems
 
+## sample#othername
+
 [[Link to sub-part of another page | Parts-(Tundra-Series)#construction]]
 
 _**Due to the great [thread calamity of 2017](http://forum.kerbalspaceprogram.com/index.php?/topic/154537-missing-addon-threads/), RoverDude has started a [new MKS Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/154587-12x-temporary-mks-karbonite-support-thread/).**_
