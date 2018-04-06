@@ -44,7 +44,7 @@ Used in Parts |
 
 ## Core  
 
-Animation modules affect how the apart is animated. 
+Core modules are associated with core KSP capabilities 
 
 ### Command
 Module Name: ModuleCommand 
@@ -55,66 +55,6 @@ Used in Parts |
 
 ### Data Transmitter
 Module Name: ModuleDataTransmitter 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Decouple
-Module Name: ModuleDecouple 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Kerb Net Access
-Module Name: ModuleKerbNetAccess 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Light
-Module Name: ModuleLight 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Overheat Display
-Module Name: ModuleOverheatDisplay 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Probe Control Point
-Module Name: ModuleProbeControlPoint 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Structural Node
-Module Name: ModuleStructuralNode 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-### Toggle Crossfeed
-Module Name: ModuleToggleCrossfeed 
-This module ... 
-
-Used in Parts | 
-:-----|
-
-# Experience  
-
-Animation modules affect how the apart is animated. 
-
-### Experience Management
-Module Name: ModuleExperienceManagement 
 This module ... 
 
 Used in Parts | 
