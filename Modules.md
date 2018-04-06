@@ -3,19 +3,19 @@
 Code-wise, MKS parts contain specific modules that implement the different capabilities. This page lists the different modules used by MKS and provides a brief description of their capability.  In addition, each section also identifies which parts implement that module, so, for example, you could find all part [Habitation](#habitation) modules to see which ones should be included to ensure you can make a trip of specific duration.
 
 The Modules are divided into the following functional groups:
-* [Animation] 
-* [Core] 
-* [Experience] 
-* [Ground Construction] 
-* [Heat] 
-* [KIS] 
-* [Life Support] 
-* [Logistics] 
-* [Miscellaneous] 
-* [Power] 
-* [Resource Management] 
-* [Science] 
-* [Weight Distribution] 
+* [Animation](#Animation) 
+* [Core](#Core) 
+* [Experience](#Experience) 
+* [Ground Construction](#Ground-Construction) 
+* [Heat](#Heat) 
+* [KIS](#KIS) 
+* [Life Support](#Life-Support) 
+* [Logistics](#Logistics) 
+* [Miscellaneous](#Miscellaneous) 
+* [Power](#Power) 
+* [Resource Management](#Resource-Management) 
+* [Science](#Science) 
+* [Weight Distribution](#Weight-Distribution) 
 
 ## Animation  
 
