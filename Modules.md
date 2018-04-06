@@ -1,29 +1,121 @@
 # Modules
 
-Code-wise, MKS parts contain specific modules that implement the different capabilities. This page lists the different modules used by MKS and provides a brief description of their capability.  In addition, each section also identifies which aparts implement that module, so, for example, you could find all part [Habitation](#habitation) modules to see which ones should be included to ensure you can make a trip of specific duration.
+Code-wise, MKS parts contain specific modules that implement the different capabilities. This page lists the different modules used by MKS and provides a brief description of their capability.  In addition, each section also identifies which parts implement that module, so, for example, you could find all part [Habitation](#habitation) modules to see which ones should be included to ensure you can make a trip of specific duration.
 
-## Fire Spitter Fuel Switch
-Module Name: FSfuelSwitch 
+The Modules are divided into the following functional groups:
+* [Animation] 
+* [Core] 
+* [Experience] 
+* [Ground Construction] 
+* [Heat] 
+* [KIS] 
+* [Life Support] 
+* [Logistics] 
+* [Miscellaneous] 
+* [Power] 
+* [Resource Management] 
+* [Science] 
+* [Weight Distribution] 
 
-Allows for type of fuel to be changed 
+## Animation  
 
-Used In Parts | 
-:------| 
-[MKS 'Tundra' Inflatable Storage Module](#Tundra_ISM) | 
-[MKS 'Ranger' Inflatable Storage Module](#Ranger_ISM) | 
+Animation modules affect how the apart is animated. 
 
-## Habitation
-Module Name: ModuleHabitation 
+### Animate Generic
+Module Name: ModuleAnimateGeneric 
+This module ... 
 
-Increases the Habitation counter. 
+Used in Parts | 
+:-----|
 
-Used In Parts | 
-:------| 
-[MKS 'Ranger' Habitation Module](#Ranger_HabModule) | 
-[MKS 'Ranger' Mini-Habitation Module](#Ranger_MiniHab) | 
-[MKS 'Tundra' Expandable Habitat (2.75m)](#Tundra_275_Hab) | 
-[MKS 'Tundra' Expandable Habitat (4.25m)](#Tundra_425_Hab) | 
-[MKS 'Tundra' Habitation Ring](#Tundra_HabRing) | 
-[MKS 'Tundra' Kerbitat (2.5m)](#Tundra_Kerbitat250) | 
-[MKS 'Tundra' Kerbitat (3.75m)](#Tundra_Kerbitat375) | 
-[MKS 'Ranger' Thermal Control System](#Ranger_HeatPump) | 
+### Animation Group
+Module Name: ModuleAnimationGroup 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### USI Animation
+Module Name: USIAnimation 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+## Core  
+
+Animation modules affect how the apart is animated. 
+
+### Command
+Module Name: ModuleCommand 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Data Transmitter
+Module Name: ModuleDataTransmitter 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Decouple
+Module Name: ModuleDecouple 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Kerb Net Access
+Module Name: ModuleKerbNetAccess 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Light
+Module Name: ModuleLight 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Overheat Display
+Module Name: ModuleOverheatDisplay 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Probe Control Point
+Module Name: ModuleProbeControlPoint 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Structural Node
+Module Name: ModuleStructuralNode 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+### Toggle Crossfeed
+Module Name: ModuleToggleCrossfeed 
+This module ... 
+
+Used in Parts | 
+:-----|
+
+# Experience  
+
+Animation modules affect how the apart is animated. 
+
+### Experience Management
+Module Name: ModuleExperienceManagement 
+This module ... 
+
+Used in Parts | 
+:-----|
