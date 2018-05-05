@@ -18,512 +18,431 @@ The Modules are divided into the following functional groups:
 * [Science](#science)
 * [Weight Distribution](#weight-distribution)
 
-## Animation 
+## Animation  
 
 Animation modules affect how the apart is animated. 
 
-### Animate Generic
+Animate Generic 
 Module Name: ModuleAnimateGeneric 
+This module ... 
 
-This module ...
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
-Used in Parts | 
-:-----| 
-[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
-[MKS Duna Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) | 
-[MKS Duna Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) | 
-[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | 
-[MKS Duna Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) | 
-[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
-[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Animation Group
+Animation Group 
 Module Name: ModuleAnimationGroup 
+This module ... 
 
-This module ...
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | 
 
-Used in Parts | 
-:-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### USI Animation
-Module Name: USIAnimation 
-
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Core 
-
-Core modules are associated with core KSP capabilities 
-
-### Command
-Module Name: ModuleCommand 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-"
-"### Data Transmitter
-Module Name: ModuleDataTransmitter 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Decouple
-Module Name: ModuleDecouple 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Kerb Net Access
-Module Name: ModuleKerbNetAccess 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Light
-Module Name: ModuleLight 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Overheat Display
-Module Name: ModuleOverheatDisplay 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Probe Control Point
-Module Name: ModuleProbeControlPoint 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Structural Node
-Module Name: ModuleStructuralNode 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Toggle Crossfeed
-Module Name: ModuleToggleCrossfeed 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Experience 
-
-Expperience modules affect how experience is accumulated and reported. 
-
-### Experience Management
-Module Name: ModuleExperienceManagement 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Space Academy
-Module Name: SpaceAcademy 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Ground Construction 
-
-Ground Construction are associated with the ehavior of the Ground Construction modules, such as providing the command Workshop required to deploy GC kits 
-
-### Ground Construction (GC) Workshop
-Module Name: GroundWorkshop 
-GC workshops are required to deploy GC shipping containers.
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Heat 
-
-Heat modules affect how heat is calculated and dissipated within a part 
-
-### Core Heat
-Module Name: ModuleCoreHeat 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Heat Pump
-Module Name: ModuleHeatPump 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## KIS 
-
-KIS modules are associated with behavior from the Kerbal Inventory System (KIS) 
-
-### KIS Item
-Module Name: ModuleKISItem 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Life Support 
-
-Life support modules affect how Supplies, Habitation, and Homesickness values are determined. 
-
-### Colony Rewards
-Module Name: ModuleColonyRewards 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Efficiency Part
-Module Name: ModuleEfficiencyPart 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Habitation
-Module Name: ModuleHabitation 
-Increases the Habitation counter.
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Life Support
-Module Name: ModuleLifeSupport 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Life Support Extender
-Module Name: ModuleLifeSupportExtender 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Life Support Recycler
-Module Name: ModuleLifeSupportRecycler 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Logistics 
-
-Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
-
-### Auto Repairer
-Module Name: ModuleAutoRepairer 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Bulk Converter
-Module Name: ModuleBulkConverter 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Orbital Logistics
-Module Name: ModuleOrbitalLogistics 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Planetary Logistics
-Module Name: ModulePlanetaryLogistics 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### USI Field Repair
-Module Name: USI_ModuleFieldRepair 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### USI Recycle Bin
-Module Name: USI_ModuleRecycleBin 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### USI Resource Warehouse
-Module Name: USI_ModuleResourceWarehouse 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Miscellaneous 
-
-A hoodge-podge collection of modules that don't really fit in any of the other areas 
-
-### MKS Module
-Module Name: MKSModule 
-Command Module
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Power 
-
-Power Modules affect how power consumption and generation are determined 
-
-### Power Coupler
-Module Name: ModulePowerCoupler 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Power Distributor
-Module Name: ModulePowerDistributor 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Resource Management 
-
-Resource Management Modules affect how resources are produced and consumed 
-
-### Fire Spitter Fuel Switch
-Module Name: FSfuelSwitch 
-Allows storage of different combinations of resources that can be changed in the VAB/SPC or in-game
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Fire Spitter Texture Switch
-Module Name: FStextureSwitch2 
-Allows the decals and skis to be changed in the VAB/SPC or in-game
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Resource Converter
-Module Name: ModuleResourceConverter_USI 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Resource Distributor
-Module Name: ModuleResourceDistributor 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Resource Surveyor
-Module Name: ModuleResourceSurveyor 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Science 
-
-Science Modules affect how science is produced, collected, and reported. 
-
-### Science Container
-Module Name: ModuleScienceContainer 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Science Converter
-Module Name: ModuleScienceConverter 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Science Lab
-Module Name: ModuleScienceLab 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Swap 
-
-Science Modules affect how science is produced, collected, and reported. 
-
-### Swap Controller New
-Module Name: ModuleSwapControllerNew 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Swap Option
-Module Name: ModuleSwapOption 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Swappable Converter
-Module Name: ModuleSwappableConverter 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-### Swappable Converter New
-Module Name: ModuleSwappableConverterNew 
-This module ...
-
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
-
-## Weight Distribution 
+## Weight Distribution  
 
 Weight Distribution modules affect how parts interact (or don't) with the KSP physics model 
 
-### Weight Distributable Cargo
+USI Inertial Dampener 
+Module Name: USIAnimation 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+
+
+## Logistics  
+
+Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
+
+Bulk Converter 
+Module Name: ModuleCommand 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+Bulk Converter 
+Module Name: ModuleDataTransmitter 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
+
+Bulk Converter 
+Module Name: ModuleDecouple 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) | 
+
+
+Bulk Converter 
+Module Name: ModuleKerbNetAccess 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+Bulk Converter 
+Module Name: ModuleLight 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+Orbital Logistics 
+Module Name: ModuleOverheatDisplay 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+
+
+Planetary Logistics 
+Module Name: ModuleProbeControlPoint 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+## Science  
+
+Science Modules affect how science is produced, collected, and reported. 
+
+Science Lab 
+Module Name: ModuleStructuralNode 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+## Swap  
+
+Science Modules affect how science is produced, collected, and reported. 
+
+Swappable Converter New 
+Module Name: ModuleToggleCrossfeed 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | [MKS Ranger 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) | 
+
+
+## Logistics  
+
+Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
+
+Bulk Converter 
+Module Name: ModuleExperienceManagement 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+## Weight Distribution  
+
+Weight Distribution modules affect how parts interact (or don't) with the KSP physics model 
+
+Weight Distributor 
+Module Name: SpaceAcademy 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | [MKS Tundra Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) | 
+
+
+#N/A
+#N/A
+Bulk Converter 
+Module Name: ModuleHeatPump 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) | [MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | [MKS Ranger Thermal Control System](Parts-%28Ranger-Series%29#mks-ranger-thermal-control-system) | 
+
+
+Bulk Converter 
+Module Name: ModuleKISItem 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Ranger Mini-Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-mini-habitation-module) | [MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | 
+
+
+Bulk Converter 
+Module Name: ModuleColonyRewards 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+Bulk Converter 
+Module Name: ModuleEfficiencyPart 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+Bulk Converter 
+Module Name: ModuleHabitation 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) | [MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | 
+
+
+Bulk Converter 
+Module Name: ModuleLifeSupport 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+Bulk Converter 
+Module Name: ModuleLifeSupportExtender 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Medical Bay (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(2.5m)) | [MKS Tundra Medical Bay (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(3.75m)) | 
+
+
+Bulk Converter 
+Module Name: ModuleLifeSupportRecycler 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+Auto Repairer 
+Module Name: ModuleAutoRepairer 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+Bulk Converter 
+Module Name: ModuleBulkConverter 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+
+
+Orbital Logistics 
+Module Name: ModuleOrbitalLogistics 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+Planetary Logistics 
+Module Name: ModulePlanetaryLogistics 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+## Weight Distribution  
+
+Weight Distribution modules affect how parts interact (or don't) with the KSP physics model 
+
+USI Inertial Dampener 
+Module Name: USI_ModuleFieldRepair 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+USI Inertial Dampener 
+Module Name: USI_ModuleRecycleBin 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+USI Inertial Dampener 
+Module Name: USI_ModuleResourceWarehouse 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+
+
+#N/A
+#N/A
+Planetary Logistics 
+Module Name: ModulePowerDistributor 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Ranger Scout-200 Power Pack](Parts-%28Ranger-Series%29#mks-ranger-scout-200-power-pack) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+
+
+#N/A
+#N/A
+#N/A
+Resource Distributor 
+Module Name: ModuleResourceDistributor 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+Resource Surveyor 
+Module Name: ModuleResourceSurveyor 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
+
+## Science  
+
+Science Modules affect how science is produced, collected, and reported. 
+
+Science Container 
+Module Name: ModuleScienceContainer 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+
+
+Science Converter 
+Module Name: ModuleScienceConverter 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
+
+Science Lab 
+Module Name: ModuleScienceLab 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
+
+## Swap  
+
+Science Modules affect how science is produced, collected, and reported. 
+
+Swap Controller New 
+Module Name: ModuleSwapControllerNew 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+
+
+Swap Option 
+Module Name: ModuleSwapOption 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+
+
+Swappable Converter 
+Module Name: ModuleSwappableConverter 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
+Swappable Converter New 
+Module Name: ModuleSwappableConverterNew 
+This module ... 
+
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+
+
+## Weight Distribution  
+
+Weight Distribution modules affect how parts interact (or don't) with the KSP physics model 
+
+Weight Distributable Cargo 
 Module Name: ModuleWeightDistributableCargo 
-This module ...
+This module ... 
 
-Used in Parts | 
-:-----| 
+Used In Part(s) | 
+:-------------| 
+[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
 
-### Weight Distributor
+Weight Distributor 
 Module Name: ModuleWeightDistributor 
-This module ...
+This module ... 
 
-Used in Parts | 
-:-----| 
+Used In Part(s) | 
+:-------------| 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
 
-### USI Inertial Dampener
+USI Inertial Dampener 
 Module Name: USI_InertialDampener 
-This module ...
+This module ... 
 
-Used in Parts | 
-:-----| 
-
-_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+Used In Part(s) | 
+:-------------| 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
 
