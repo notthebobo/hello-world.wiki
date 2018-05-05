@@ -29,6 +29,14 @@ This module ...
 
 Used in Parts | 
 :-----| 
+[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+[MKS Duna Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) | 
+[MKS Duna Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) | 
+[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | 
+[MKS Duna Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) | 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
 _* INSERT VALUES FROM MODULE_PARTS TAB *_ 
 
