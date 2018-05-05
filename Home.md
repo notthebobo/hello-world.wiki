@@ -1,5 +1,8 @@
 [Parts (Ranger Series)](parts-%28ranger-series%29#mks-ranger-ball-hub)
 
+[Parts (Ranger Series)](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module)
+
+
 KSP includes a number of stock resources that MKS utilizes and that players should already be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. MKS relies on the [Community Resource Pack (CRP)](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-12-community-resource-pack-060-new-resources) to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
 
 This section shows a high-level conversion chart and a list of all the used resources
