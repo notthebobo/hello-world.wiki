@@ -4,7 +4,20 @@ Code-wise, MKS parts contain specific modules that implement the different capab
 
 The Modules are divided into the following functional groups:
 
-_* INSERT CONTENTS FROM MODULE_GROUPS TAB *_
+* [Animation](#animation)
+* [Core](#core)
+* [Experience](#experience)
+* [Ground Construction](#ground-construction)
+* [Heat](#heat)
+* [KIS](#kis)
+* [Life Support](#life-support)
+* [Logistics](#logistics)
+* [Miscellaneous](#miscellaneous)
+* [Power](#power)
+* [Resource Management](#resource-management)
+* [Science](#science)
+* [Weight Distribution](#weight-distribution)
+
 
 _* INSERT CONTENTS FROM MODULE_PAGE_2 TAB *_
 
