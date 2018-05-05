@@ -18,7 +18,7 @@ The Modules are divided into the following functional groups:
 * [Science](#science)
 * [Weight Distribution](#weight-distribution)
 
-"## Resource Management  
+## Resource Management  
 
 Resource Management Modules affect how resources are produced and consumed 
 
@@ -537,4 +537,4 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_
