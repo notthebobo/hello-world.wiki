@@ -29,7 +29,9 @@ Allows storage of different combinations of resources that can be changed in the
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Fire Spitter Texture Switch 
 Module Name: FStextureSwitch2 
 Allows the decals and skis to be changed in the VAB/SPC or in-game 
@@ -37,7 +39,9 @@ Allows the decals and skis to be changed in the VAB/SPC or in-game
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Ground Construction  
 
 Ground Construction are associated with the ehavior of the Ground Construction modules, such as providing the command Workshop required to deploy GC kits 
@@ -49,7 +53,9 @@ GC workshops are required to deploy GC shipping containers.
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Miscellaneous  
 
 A hoodge-podge collection of modules that don't really fit in any of the other areas 
@@ -61,7 +67,9 @@ Command Module
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Animation  
 
 Animation modules affect how the apart is animated. 
@@ -73,7 +81,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Animation Group 
 Module Name: ModuleAnimationGroup 
 This module ... 
@@ -81,7 +91,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Logistics  
 
 Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
@@ -93,7 +105,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Bulk Converter 
 Module Name: ModuleBulkConverter 
 This module ... 
@@ -101,7 +115,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Life Support  
 
 Life support modules affect how Supplies, Habitation, and Homesickness values are determined. 
@@ -113,7 +129,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -125,7 +143,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Heat  
 
 Heat modules affect how heat is calculated and dissipated within a part 
@@ -137,7 +157,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -149,7 +171,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Decouple 
 Module Name: ModuleDecouple 
 This module ... 
@@ -157,7 +181,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Life Support  
 
 Life support modules affect how Supplies, Habitation, and Homesickness values are determined. 
@@ -169,7 +195,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Experience  
 
 Expperience modules affect how experience is accumulated and reported. 
@@ -181,7 +209,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Life Support  
 
 Life support modules affect how Supplies, Habitation, and Homesickness values are determined. 
@@ -193,7 +223,9 @@ Increases the Habitation counter.
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Heat  
 
 Heat modules affect how heat is calculated and dissipated within a part 
@@ -205,7 +237,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -217,7 +251,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## KIS  
 
 KIS modules are associated with behavior from the Kerbal Inventory System (KIS) 
@@ -229,7 +265,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Life Support  
 
 Life support modules affect how Supplies, Habitation, and Homesickness values are determined. 
@@ -241,7 +279,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Life Support Extender 
 Module Name: ModuleLifeSupportExtender 
 This module ... 
@@ -249,7 +289,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Life Support Recycler 
 Module Name: ModuleLifeSupportRecycler 
 This module ... 
@@ -257,7 +299,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -269,7 +313,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Logistics  
 
 Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
@@ -281,7 +327,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -293,7 +341,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Logistics  
 
 Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
@@ -305,7 +355,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Power  
 
 Power Modules affect how power consumption and generation are determined 
@@ -317,7 +369,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Power Distributor 
 Module Name: ModulePowerDistributor 
 This module ... 
@@ -325,7 +379,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -337,7 +393,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Resource Management  
 
 Resource Management Modules affect how resources are produced and consumed 
@@ -349,7 +407,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Resource Distributor 
 Module Name: ModuleResourceDistributor 
 This module ... 
@@ -357,7 +417,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Resource Surveyor 
 Module Name: ModuleResourceSurveyor 
 This module ... 
@@ -365,7 +427,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Science  
 
 Science Modules affect how science is produced, collected, and reported. 
@@ -377,7 +441,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Science Converter 
 Module Name: ModuleScienceConverter 
 This module ... 
@@ -385,7 +451,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Science Lab 
 Module Name: ModuleScienceLab 
 This module ... 
@@ -393,7 +461,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -405,7 +475,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Swap  
 
 Science Modules affect how science is produced, collected, and reported. 
@@ -417,7 +489,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Swap Option 
 Module Name: ModuleSwapOption 
 This module ... 
@@ -425,7 +499,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Swappable Converter 
 Module Name: ModuleSwappableConverter 
 This module ... 
@@ -433,7 +509,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Swappable Converter New 
 Module Name: ModuleSwappableConverterNew 
 This module ... 
@@ -441,7 +519,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Core  
 
 Core modules are associated with core KSP capabilities 
@@ -453,7 +533,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Weight Distribution  
 
 Weight Distribution modules affect how parts interact (or don't) with the KSP physics model 
@@ -465,7 +547,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "Weight Distributor 
 Module Name: ModuleWeightDistributor 
 This module ... 
@@ -473,7 +557,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Experience  
 
 Expperience modules affect how experience is accumulated and reported. 
@@ -485,7 +571,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Weight Distribution  
 
 Weight Distribution modules affect how parts interact (or don't) with the KSP physics model 
@@ -497,7 +585,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Logistics  
 
 Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
@@ -509,7 +599,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "USI Recycle Bin 
 Module Name: USI_ModuleRecycleBin 
 This module ... 
@@ -517,7 +609,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "USI Resource Warehouse 
 Module Name: USI_ModuleResourceWarehouse 
 This module ... 
@@ -525,7 +619,9 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_"
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
+"
 "## Animation  
 
 Animation modules affect how the apart is animated. 
@@ -537,4 +633,5 @@ This module ...
 Used in Parts | 
 :-----| 
 
-_* INSERT VALUES FROM MODULE_PARTS TAB *_
+_* INSERT VALUES FROM MODULE_PARTS TAB *_ 
+
