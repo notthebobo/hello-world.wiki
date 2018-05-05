@@ -33,6 +33,7 @@ _* INSERT VALUES FROM MODULE_PARTS TAB *_
 
 ### Animation Group
 Module Name: ModuleAnimationGroup 
+
 This module ...
 
 Used in Parts | 
@@ -42,6 +43,7 @@ _* INSERT VALUES FROM MODULE_PARTS TAB *_
 
 ### USI Animation
 Module Name: USIAnimation 
+
 This module ...
 
 Used in Parts | 
