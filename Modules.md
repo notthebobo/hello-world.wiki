@@ -29,12 +29,8 @@ This module controls animation items. It's primarily used for turning on/off lig
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
-[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
-Module Name | Description | Used In Parts | 
-:-----------|:------------|:--------------| 
-ModuleAnimateGeneric | This module controls animation items. It's primarily used for turning on/off lights and raising antenaes. | [MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module), [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
 ### Animation Group
 Module Name: ModuleAnimationGroup 
@@ -43,9 +39,7 @@ This module controls complex groups of animation.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
-[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
-[MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | 
 
 
 ### USI Animation
@@ -55,8 +49,7 @@ This module provides USI-specific animation capabilities associated with the Dep
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | 
-[MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
 
 
 ## Core 
@@ -70,8 +63,7 @@ This module provide the Command capability, allowing control of the craft.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
-[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
 
 
 ### Data Transmitter
