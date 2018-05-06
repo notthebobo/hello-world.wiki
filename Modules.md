@@ -25,12 +25,15 @@ Animation modules affect how the apart is animated.
 ### Animate Generic
 Module Name: ModuleAnimateGeneric 
 
-This module controls animation items. It's primarily used for turning on/off lights and raising antennaes.
+This module controls animation items. It's primarily used for turning on/off lights and raising antenaes.
 
 Used In Part(s) | 
 :-------------| 
 [MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
+Module Name | Description | Used In Parts | 
+:-----------|:------------|:--------------| 
+ModuleAnimateGeneric | This module controls animation items. It's primarily used for turning on/off lights and raising antenaes. | [MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
 
 ### Animation Group
 Module Name: ModuleAnimationGroup 
