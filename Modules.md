@@ -105,14 +105,6 @@ USI_ModuleFieldRepair | This module allows the :gear:`Machinery` to be manually 
 USI_ModuleRecycleBin | This module allow the part to convert input resources back into their component resources. | [MKS Tundra Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant), [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
 USI_ModuleResourceWarehouse | This module allows the storing of USI resources.  Used by the inflatable storage modules (iSM). | [MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module), [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
 
-## Miscellaneous 
-
-Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
-
-Module Name | Description | Used In Part(s) | 
-:----------- |:------------|:-----------------| 
-MKSModule | Command Module | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter), [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
-
 ## Power 
 
 Power Modules affect how power consumption and generation are determined 
@@ -164,3 +156,11 @@ Module Name | Description | Used In Part(s) |
 ModuleWeightDistributableCargo | This module allows the part to have its mass  dynamically redistributed across the craft. | [MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop), [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
 ModuleWeightDistributor | This module allows the part to dynamically redistribute the mass to that it is centered in the craft. | [MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module), [MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | 
 USI_InertialDampener | This module allows for the mass to be 'discounted' when physics is initiate, resulting in a stable craft on the ground upon resumption of a scene. | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter), [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+## Miscellaneous 
+
+Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems 
+
+Module Name | Description | Used In Part(s) | 
+:----------- |:------------|:-----------------| 
+MKSModule | Command Module | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter), [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
