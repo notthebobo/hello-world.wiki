@@ -25,9 +25,7 @@ Animation modules affect how the apart is animated.
 Module Name | Description | Used In Part(s) | 
 :----------- |:------------|:-----------------| 
 ModuleAnimateGeneric | This module controls animation items. It's primarily used for turning on/off lights and raising antennas. | [MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module), [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab),  | 
-
 ModuleAnimationGroup | This module controls complex groups of animation. | [MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module), [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab), [MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter),  | 
-
 USIAnimation | This module provides USI-specific animation capabilities associated with the Deploy action. | [MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring), [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module),  | 
 
 ## Core 
