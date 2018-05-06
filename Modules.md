@@ -29,7 +29,9 @@ This module controls animation items. It's primarily used for turning on/off lig
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
 
 
 ### Animation Group
@@ -39,7 +41,10 @@ This module controls complex groups of animation.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | 
+
 
 
 ### USI Animation
@@ -49,7 +54,9 @@ This module provides USI-specific animation capabilities associated with the Dep
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | 
+[MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+
 
 
 ## Core 
@@ -63,7 +70,9 @@ This module provide the Command capability, allowing control of the craft.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Data Transmitter
@@ -73,7 +82,10 @@ This module allows parts to transmit data.  Primarily related to antennae.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | 
+[MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
 
 
 ### Decouple
@@ -83,7 +95,11 @@ This module allows for the separation of parts of a craft.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) | 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | 
+[MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Ranger 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) | 
+
 
 
 ### Kerb Net Access
@@ -93,7 +109,9 @@ This module allows the user to access the KerbalNet.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Light
@@ -103,7 +121,9 @@ This module is associated with a prt that generates light.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Overheat Display
@@ -113,7 +133,9 @@ This module allows the part to display visual cues to the occurrence of overheat
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | 
+[MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+
 
 
 ### Probe Control Point
@@ -123,7 +145,9 @@ This module allows for a Pilot in the associated part to control other command m
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Structural Node
@@ -133,7 +157,9 @@ This module allows for the attachment of other parts.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Toggle Crossfeed
@@ -143,7 +169,11 @@ This module allows the disabilling and re-enablement of the flow of resources ac
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | [MKS Ranger 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+[MKS Ranger 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) | 
+
 
 
 ## Experience 
@@ -157,7 +187,9 @@ This module allows for changing the experince of Kerbals in the associated part.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Tundra Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Space Academy
@@ -167,7 +199,10 @@ This module allows for the enhancing of Kerbals experience.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | [MKS Tundra Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | 
+[MKS Tundra Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) | 
+
 
 
 ## Ground Construction 
@@ -181,7 +216,9 @@ GC workshops are required to deploy GC shipping containers.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ## Heat 
@@ -195,7 +232,9 @@ This module controls the generation, removal, and calculation of heat related to
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+[MKS Duna Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) | 
+[MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+
 
 
 ### Heat Pump
@@ -205,7 +244,10 @@ This module is used by the Ranger Heatpump to remove massive amounts of excesive
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) | [MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | [MKS Ranger Thermal Control System](Parts-%28Ranger-Series%29#mks-ranger-thermal-control-system) | 
+[MKS Tundra Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) | 
+[MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | 
+[MKS Ranger Thermal Control System](Parts-%28Ranger-Series%29#mks-ranger-thermal-control-system) | 
+
 
 
 ## KIS 
@@ -219,7 +261,9 @@ This module allows parts to interact with the Kerbal Inventory System [(KIS)](ht
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Mini-Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-mini-habitation-module) | [MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | 
+[MKS Ranger Mini-Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-mini-habitation-module) | 
+[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | 
+
 
 
 ## Life Support 
@@ -233,7 +277,9 @@ Parts with this module contribute to the calculation and generation of Colony Re
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Efficiency Part
@@ -243,7 +289,9 @@ This moduleimproves the efficiencies of part associates with Greenhouse, Crusher
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Habitation
@@ -253,7 +301,9 @@ Increases the Habitation counter.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) | [MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | 
+[MKS Tundra Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) | 
+[MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | 
+
 
 
 ### Life Support
@@ -263,7 +313,9 @@ This module allows for the part to contribute to the calculation of available an
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Life Support Extender
@@ -273,7 +325,9 @@ This module allows increasing of values associated with the Living Module and Me
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Medical Bay (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(2.5m)) | [MKS Tundra Medical Bay (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(3.75m)) | 
+[MKS Tundra Medical Bay (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(2.5m)) | 
+[MKS Tundra Medical Bay (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(3.75m)) | 
+
 
 
 ### Life Support Recycler
@@ -283,7 +337,9 @@ This module allows the associated part to act as a Purifier or Recycler, which a
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Tundra Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ## Logistics 
@@ -297,7 +353,9 @@ Parts with this module automatically repair the other partsaround them, replacin
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Bulk Converter
@@ -307,7 +365,9 @@ This module allows the associated part to extract all available resources into w
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Ranger Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+
 
 
 ### Orbital Logistics
@@ -317,7 +377,9 @@ This module allows the part to participate in Orbital Logistics.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Planetary Logistics
@@ -327,7 +389,9 @@ This module allows the part to participate in [Planetary Logistics](Functions-%2
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### USI Field Repair
@@ -337,7 +401,9 @@ This module allows the :gear:`Machinery` to be manually replaced/filled by an En
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### USI Recycle Bin
@@ -347,7 +413,9 @@ This module allow the part to convert input resources back into their component 
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### USI Resource Warehouse
@@ -357,7 +425,9 @@ This module allows the storing of USI resources.  Used by the inflatable storage
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | 
+[MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+
 
 
 ## Miscellaneous 
@@ -371,7 +441,9 @@ Command Module
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ## Power 
@@ -385,7 +457,9 @@ This module allows the associated part to accept or passon :zap:`ElectricCharge`
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Power Distributor
@@ -395,7 +469,9 @@ This module allows parts to tranmist or pass on :zap:`ElectricCharge`.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Scout-200 Power Pack](Parts-%28Ranger-Series%29#mks-ranger-scout-200-power-pack) | [MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+[MKS Ranger Scout-200 Power Pack](Parts-%28Ranger-Series%29#mks-ranger-scout-200-power-pack) | 
+[MKS Tundra Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) | 
+
 
 
 ## Resource Management 
@@ -409,7 +485,9 @@ Allows storage of different combinations of resources that can be changed in the
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | 
+[MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+
 
 
 ### Fire Spitter Texture Switch
@@ -419,7 +497,9 @@ Allows the decals and skis to be changed in the VAB/SPC or in-game
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | [MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+[MKS Ranger Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) | 
+[MKS Tundra Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) | 
+
 
 
 ### Resource Converter
@@ -429,7 +509,9 @@ This module allows for the conversion of specific USI resources.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Resource Distributor
@@ -439,7 +521,9 @@ This module allow the part manned part to extract materials from the planetary l
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Resource Surveyor
@@ -449,7 +533,9 @@ This module allows the part to survey planets or asteroids for resources.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Tundra Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) | 
+
 
 
 ### Swap Option
@@ -459,7 +545,11 @@ This module provides a means to change the functionality associated with the par
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+
 
 
 ### Swappable Converter
@@ -469,7 +559,9 @@ This module allows the functionality of the various 'bays' to be changed in the 
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Swappable Converter New
@@ -479,7 +571,10 @@ This module allows the functionality of the various 'bays' to be changed in the 
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+
 
 
 ## Science 
@@ -493,7 +588,9 @@ This module allows the part to store Science.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+
 
 
 ### Science Converter
@@ -503,7 +600,10 @@ This module convert science into data.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
 
 
 ### Science Lab
@@ -513,7 +613,11 @@ This module allows the part to process Science.
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | [MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | [MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Tundra Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+[MKS Ranger Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) | 
+
 
 
 ## Swap 
@@ -527,7 +631,10 @@ This module provides a means to change the functionality associated with the par
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | [MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Duna Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) | 
+
 
 
 ## Weight Distribution 
@@ -541,7 +648,9 @@ This module allows the part to have its mass  dynamically redistributed across t
 
 Used In Part(s) | 
 :-------------| 
-[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Ranger Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
 
 
 ### Weight Distributor
@@ -551,7 +660,9 @@ This module allows the part to dynamically redistribute the mass to that it is c
 
 Used In Part(s) | 
 :-------------| 
-[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | [MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | 
+[MKS Duna Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) | 
+[MKS Ranger Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) | 
+
 
 
 ### USI Inertial Dampener
@@ -561,5 +672,8 @@ This module allows for the mass to be 'discounted' when physics is initiate, res
 
 Used In Part(s) | 
 :-------------| 
-[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | [MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+[MKS Tundra Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) | 
+[MKS Tundra Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) | 
+
+
 
