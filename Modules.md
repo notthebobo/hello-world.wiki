@@ -25,7 +25,7 @@ Animation modules affect how the apart is animated.
 
 ### ModuleAnimateGeneric
 
-Controls animation items. Primarily used for turning on/off lights and raising antennas.  Used in the following part(s): 
+Animate Generic  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -35,43 +35,35 @@ Controls animation items. Primarily used for turning on/off lights and raising a
 * [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Ranger' Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) 
+* [UKS Mobile Launch Platform](Parts-%28MKS-General-Components%29#uks-mobile-launch-platform) 
+* [Landing Stabilizer](Parts-%28MKS-General-Components%29#landing-stabilizer) 
+* [SkyCrane](Parts-%28MKS-General-Components%29#skycrane) 
+* [Wide landing leg](Parts-%28MKS-General-Components%29#wide-landing-leg) 
 ### ModuleAnimationGroup
 
-Controls complex groups of animation.  Used in the following part(s): 
+Animation Group  Used in the following part(s): 
 
 * [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
 * [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
 * [MKS 'Ranger' Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) 
-### USIAnimation
-
-Provides USI-specific animation capabilities associated with the Deploy action.  Used in the following part(s): 
-
-* [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
-* [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
-* [MKS 'Duna' Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) 
-* [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
-* [MKS 'Duna' Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) 
-* [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
-* [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
-* ['Sunflower' Portable Light Kit](#sunflower-portable-light-kit) 
-* [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
-* [MKS 'Ranger' Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-habitation-module) 
-* [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
-* [MKS 'Ranger' Mini-Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-mini-habitation-module) 
-* [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
-* [MKS 'Tundra' Expandable Habitat (2.75m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(2.75m)) 
-* [MKS 'Tundra' Expandable Habitat (4.25m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(4.25m)) 
-* [MKS 'Tundra' Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) 
-* [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
 ---
 
 ## Core
 
 Core modules are associated with core KSP capabilities
 
+### FSanimateGeneric
+
+FireSpitter Generic Animation  Used in the following part(s): 
+
+* [UKS Orbital Shipyard](Parts-%28MKS-General-Components%29#uks-orbital-shipyard) 
 ### ModuleCommand
 
-Provides the Command capability, allowing control of the craft.  Used in the following part(s): 
+Command  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -109,23 +101,33 @@ Provides the Command capability, allowing control of the craft.  Used in the fol
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
 ### ModuleDataTransmitter
 
-Allows parts to transmit data. Primarily related to antennae.  Used in the following part(s): 
+Data Transmitter  Used in the following part(s): 
 
 * [MKS 'Ranger' Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) 
 ### ModuleDecouple
 
-Allows for the separation of parts of a craft.  Used in the following part(s): 
+Decouple  Used in the following part(s): 
 
 * [MKS 'Ranger' 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) 
+### ModuleEngines
+
+Egines  Used in the following part(s): 
+
+* [SkyCrane](Parts-%28MKS-General-Components%29#skycrane) 
+### ModuleFuelJettison
+
+Fuel Jettison  Used in the following part(s): 
+
+* [Inflatable LFO Tank](Parts-%28MKS-General-Components%29#inflatable-lfo-tank) 
 ### ModuleKerbNetAccess
 
-Allows the user to access the KerbalNet.  Used in the following part(s): 
+Kerb Net Access  Used in the following part(s): 
 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
 ### ModuleLight
 
-Allows a part to generate light.  Used in the following part(s): 
+Light  Used in the following part(s): 
 
 * ['Sunflower' Portable Light Kit](#sunflower-portable-light-kit) 
 * [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
@@ -136,24 +138,38 @@ Allows a part to generate light.  Used in the following part(s):
 * [MKS 'Ranger' Mini-Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-mini-habitation-module) 
 * [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [UKS Orbital Shipyard](Parts-%28MKS-General-Components%29#uks-orbital-shipyard) 
+* [MKS Kerbitrail(tm) FlexOTube](Parts-%28MKS-General-Components%29#mks-kerbitrail(tm)-flexotube) 
 ### ModuleOverheatDisplay
 
-Allows the part to display visual cues to the occurrence of overheating  Used in the following part(s): 
+Overheat Display  Used in the following part(s): 
 
 * [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
 * [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
 * [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
 * [MKS 'Tundra' Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ### ModuleProbeControlPoint
 
-Allows for a Pilot in the associated part to control other command modules.  Used in the following part(s): 
+Probe Control Point  Used in the following part(s): 
 
 * [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
+### ModuleReactionWheel
+
+Rection Wheel  Used in the following part(s): 
+
+* [SkyCrane](Parts-%28MKS-General-Components%29#skycrane) 
 ### ModuleStructuralNode
 
-Allows for the attachment of other parts.  Used in the following part(s): 
+Structural Node  Used in the following part(s): 
 
 * [MKS 'Tundra' Agriculture Module (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-agriculture-module-(2.5m)) 
 * [MKS 'Tundra' Agriculture Module (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-agriculture-module-(3.75m)) 
@@ -181,7 +197,7 @@ Allows for the attachment of other parts.  Used in the following part(s):
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
 ### ModuleToggleCrossfeed
 
-Allows the disabling and re-enablement of the flow of resources across the part.  Used in the following part(s): 
+Toggle Crossfeed  Used in the following part(s): 
 
 * [MKS 'Ranger' 2.5m stack adapter](Parts-%28Ranger-Series%29#mks-ranger-2.5m-stack-adapter) 
 ---
@@ -192,16 +208,11 @@ Experience modules affect how experience is accumulated and reported.
 
 ### ModuleExperienceManagement
 
-Allows for changing the experience of Kerbals in the associated part.  Used in the following part(s): 
+Experience Management  Used in the following part(s): 
 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Tundra' Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
-### SpaceAcademy
-
-Allows for the enhancing of Kerbals experience.  Used in the following part(s): 
-
-* [MKS 'Tundra' Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) 
 ---
 
 ## Ground Construction
@@ -210,7 +221,7 @@ Ground Construction are associated with the ehavior of the Ground Construction m
 
 ### GroundWorkshop
 
-GC workshops are required to deploy GC shipping containers.  Used in the following part(s): 
+Ground Construction (GC) Workshop  Used in the following part(s): 
 
 * [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
 * [MKS 'Tundra' Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) 
@@ -223,15 +234,22 @@ Heat modules affect how heat is calculated and dissipated within a part
 
 ### ModuleCoreHeat
 
-Controls the generation, removal, and calculation of heat related to a part of craft.  Used in the following part(s): 
+Core Heat  Used in the following part(s): 
 
 * [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
 * [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
 * [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
 * [MKS 'Tundra' Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ### ModuleHeatPump
 
-Removes massive amounts of excessive heat.  Used in the following part(s): 
+Heat Pump  Used in the following part(s): 
 
 * [MKS 'Ranger' Thermal Control System](Parts-%28Ranger-Series%29#mks-ranger-thermal-control-system) 
 ---
@@ -242,7 +260,7 @@ KIS modules are associated with behavior from the Kerbal Inventory System (KIS)
 
 ### ModuleKISItem
 
-Allows parts to interact with the Kerbal Inventory System (KIS).  Used in the following part(s): 
+KIS Item  Used in the following part(s): 
 
 * [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
 * [MKS 'Ranger' Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-habitation-module) 
@@ -256,13 +274,13 @@ Life support modules affect how Supplies, Habitation, and Homesickness values ar
 
 ### ModuleColonyRewards
 
-Parts with this module contribute to the calculation and generation of Colony Rewards.  Used in the following part(s): 
+Colony Rewards  Used in the following part(s): 
 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
 ### ModuleEfficiencyPart
 
-Improves the efficiencies of part associates with Greenhouse, Crusher, Smelter, and Workshop converters.  Used in the following part(s): 
+Efficiency Part  Used in the following part(s): 
 
 * [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
 * [MKS 'Ranger' Crush-O-Matic Portable Extractor](Parts-%28Ranger-Series%29#mks-ranger-crush-o-matic-portable-extractor) 
@@ -272,9 +290,12 @@ Improves the efficiencies of part associates with Greenhouse, Crusher, Smelter, 
 * [MKS 'Tundra' Expandable Habitat (4.25m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(4.25m)) 
 * [MKS 'Tundra' Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ### ModuleHabitation
 
-Increases the Habitation counter.  Used in the following part(s): 
+Habitation  Used in the following part(s): 
 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
 * [MKS 'Ranger' Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-habitation-module) 
@@ -286,7 +307,7 @@ Increases the Habitation counter.  Used in the following part(s):
 * [MKS 'Tundra' Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) 
 ### ModuleLifeSupport
 
-Allows for the part to contribute to the calculation of available and remaining Life Support, which is [USI-LS](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/) factor.  Used in the following part(s): 
+Life Support  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -322,7 +343,7 @@ Allows for the part to contribute to the calculation of available and remaining 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
 ### ModuleLifeSupportExtender
 
-Allows increasing of values associated with the Living Module and MedBay factors of [USI-LS](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/).  Used in the following part(s): 
+Life Support Extender  Used in the following part(s): 
 
 * [MKS 'Duna' Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) 
 * [MKS 'Duna' Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) 
@@ -332,7 +353,7 @@ Allows increasing of values associated with the Living Module and MedBay factors
 * [MKS 'Tundra' Medical Bay (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(3.75m)) 
 ### ModuleLifeSupportRecycler
 
-Allows the associated part to act as a Purifier or Recycler, which are  [USI-LS](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/) factors.  Used in the following part(s): 
+Life Support Recycler  Used in the following part(s): 
 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
@@ -347,81 +368,39 @@ Logistics modules affect how the part interacts with the local, planetary, and o
 
 ### ModuleAutoRepairer
 
-Parts with this module automatically repair the other parts around them, replacing the need to EVA an engineer and manually repair the individual items.  Used in the following part(s): 
+Auto Repairer  Used in the following part(s): 
 
 * [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
 * [MKS 'Tundra' Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
 ### ModuleBulkConverter
 
-Allows the associated part to extract all available resources into whatever containers are available.  Used by the Sifter parts.  Used in the following part(s): 
+Bulk Converter  Used in the following part(s): 
 
 * [MKS 'Ranger' Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) 
 * [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
+### ModuleLogisticsConsumer
+
+Logistics Consumer  Used in the following part(s): 
+
+* ['Sunflower' Portable Light Kit](#sunflower-portable-light-kit) 
+* [Microwave Power Tranceiver](Parts-%28MKS-General-Components%29#microwave-power-tranceiver) 
+* [Power Coupler](Parts-%28MKS-General-Components%29#power-coupler) 
 ### ModuleOrbitalLogistics
 
-Allows the part to participate in Orbital Logistics.  Used in the following part(s): 
+Orbital Logistics  Used in the following part(s): 
 
 * [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
 ### ModulePlanetaryLogistics
 
-Allows the part to participate in [Planetary Logistics](Functions-%28Logistics%29#planetary-logistics-surface-wide).  Used in the following part(s): 
+Planetary Logistics  Used in the following part(s): 
 
 * [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
-### USI_ModuleFieldRepair
-
-Allows the :gear:`Machinery` to be manually replaced/filled by an Engineer on EVA or automatically by parts with the ModuleAutoRepairer module.  Used in the following part(s): 
-
-* [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
-* [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
-* [MKS 'Duna' Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) 
-* [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
-* [MKS 'Duna' Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) 
-* [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
-* [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
-* [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
-* [MKS 'Ranger' Crush-O-Matic Portable Extractor](Parts-%28Ranger-Series%29#mks-ranger-crush-o-matic-portable-extractor) 
-* [MKS 'Ranger' Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-habitation-module) 
-* [MKS 'Ranger' Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) 
-* [MKS 'Ranger' Smelt-O-Matic Portable Smelter](Parts-%28Ranger-Series%29#mks-ranger-smelt-o-matic-portable-smelter) 
-* [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
-* [MKS 'Tundra' Expandable Habitat (2.75m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(2.75m)) 
-* [MKS 'Tundra' Expandable Habitat (4.25m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(4.25m)) 
-* [MKS 'Tundra' Agriculture Module (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-agriculture-module-(2.5m)) 
-* [MKS 'Tundra' Agriculture Module (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-agriculture-module-(3.75m)) 
-* [MKS 'Tundra' Agriculture Support Module](Parts-%28Tundra-Series%29#mks-tundra-agriculture-support-module) 
-* [MKS 'Tundra' Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) 
-* [MKS 'Tundra' Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) 
-* [MKS 'Tundra' Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) 
-* [MKS 'Tundra' Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) 
-* [MKS 'Tundra' Colonization Module (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-colonization-module-(2.5m)) 
-* [MKS 'Tundra' Colonization Module (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-colonization-module-(3.75m)) 
-* [MKS 'Tundra' Medical Bay (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(2.5m)) 
-* [MKS 'Tundra' Medical Bay (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(3.75m)) 
-* [MKS 'Tundra' Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) 
-* [MKS 'Tundra' Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) 
-* [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
-* [MKS 'Tundra' Recycling Module](Parts-%28Tundra-Series%29#mks-tundra-recycling-module) 
-* [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
-* [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
-* [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
-### USI_ModuleRecycleBin
-
-Allows the part to convert input resources back into their component resources.  Used in the following part(s): 
-
-* [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
-* [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
-* [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
-* [MKS 'Tundra' Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) 
-* [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
-### USI_ModuleResourceWarehouse
-
-Allows the storing of USI resources.  Used by the inflatable storage modules (ISM).  Used in the following part(s): 
-
-* [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
-* [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ---
 
 ## Miscellaneous
@@ -430,7 +409,7 @@ A hoodge-podge collection of modules that don't really fit in any of the other a
 
 ### MKSModule
 
-Allows the part to function as a command module.  Used in the following part(s): 
+MKS Module  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -472,15 +451,29 @@ Allows the part to function as a command module.  Used in the following part(s):
 * [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
 * [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
+* [UKS Mobile Launch Platform](Parts-%28MKS-General-Components%29#uks-mobile-launch-platform) 
+* [UKS Orbital Shipyard](Parts-%28MKS-General-Components%29#uks-orbital-shipyard) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ---
 
 ## Power
 
 Power Modules affect how power consumption and generation are determined
 
+### ModuleDeployableSolarPanel
+
+Deployable Solar Panel  Used in the following part(s): 
+
+* ['Sunflower' Portable Light Kit](#sunflower-portable-light-kit) 
 ### ModulePowerCoupler
 
-Allows the associated part to accept or pass on :zap:`ElectricCharge`.  Used in the following part(s): 
+Power Coupler  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -511,14 +504,18 @@ Allows the associated part to accept or pass on :zap:`ElectricCharge`.  Used in 
 * [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
 * [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [Microwave Power Tranceiver](Parts-%28MKS-General-Components%29#microwave-power-tranceiver) 
+* [Power Coupler](Parts-%28MKS-General-Components%29#power-coupler) 
 ### ModulePowerDistributor
 
-Allows parts to transmit or pass on :zap:`ElectricCharge`.  Used in the following part(s): 
+Power Distributor  Used in the following part(s): 
 
 * [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
 * [MKS 'Ranger' Auxiliary Control Module](Parts-%28Ranger-Series%29#mks-ranger-auxiliary-control-module) 
 * [MKS 'Ranger' Scout-200 Power Pack](Parts-%28Ranger-Series%29#mks-ranger-scout-200-power-pack) 
 * [MKS 'Tundra' Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) 
+* [Microwave Power Tranceiver](Parts-%28MKS-General-Components%29#microwave-power-tranceiver) 
+* [Power Coupler](Parts-%28MKS-General-Components%29#power-coupler) 
 ---
 
 ## Resource Management
@@ -527,19 +524,19 @@ Resource Management Modules affect how resources are produced and consumed
 
 ### FSfuelSwitch
 
-Allows storage of different combinations of resources that can be changed in the VAB/SPC or in-game.  Used in the following part(s): 
+Fire Spitter Fuel Switch  Used in the following part(s): 
 
 * [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
 * [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
 ### FStextureSwitch2
 
-Allows the decals and skis to be changed in the VAB/SPC or in-game.  Used in the following part(s): 
+Fire Spitter Texture Switch  Used in the following part(s): 
 
 * [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
 * [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
 ### ModuleResourceConverter_USI
 
-Allows for the conversion of specific USI resources.  Used in the following part(s): 
+Resource Converter  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
@@ -559,16 +556,29 @@ Allows for the conversion of specific USI resources.  Used in the following part
 * [MKS 'Tundra' Recycling Module](Parts-%28Tundra-Series%29#mks-tundra-recycling-module) 
 * [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ### ModuleResourceDistributor
 
-Allows the part to extract materials from the planetary logistics warehouse when occupied.  Used in the following part(s): 
+Resource Distributor  Used in the following part(s): 
 
 * [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
+### ModuleResourceHarvester_USI
+
+USI Resource Harvester  Used in the following part(s): 
+
+* [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
+* [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
 ### ModuleResourceSurveyor
 
-Allows the part to survey planets or asteroids for resources.  Used in the following part(s): 
+Resource Surveyor  Used in the following part(s): 
 
 * [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
 * [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
@@ -580,7 +590,7 @@ Science Modules affect how science is produced, collected, and reported.
 
 ### ModuleScienceContainer
 
-Allows the part to store Science.  Used in the following part(s): 
+Science Container  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -602,25 +612,45 @@ Allows the part to store Science.  Used in the following part(s):
 * [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
 ### ModuleScienceConverter
 
-Allows converion of science into data.  Used in the following part(s): 
+Science Converter  Used in the following part(s): 
 
 * [MKS 'Ranger' Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) 
 ### ModuleScienceLab
 
-Allows the part to process Science.  Used in the following part(s): 
+Science Lab  Used in the following part(s): 
 
 * [MKS 'Ranger' Comm-Lab](Parts-%28Ranger-Series%29#mks-ranger-comm-lab) 
-#N/A
-### ModuleSwapOption
+---
 
-Allows a part to change the functionality.  Used in the following part(s): 
+## Swap
+
+These modules allow the parts functionality to be changed by an Engineer in the field, at a cost.
+
+### ModuleSwapControllerNew
+
+Swap Controller New  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
 * [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
+### ModuleSwapOption
+
+Swap Option  Used in the following part(s): 
+
+* [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
+* [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
+* [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
 ### ModuleSwappableConverter
 
-Allows the functionality of the various 'bays' to be changed in the field, at a cost.  Used in the following part(s): 
+Swappable Converter  Used in the following part(s): 
 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
 * [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
@@ -640,13 +670,20 @@ Allows the functionality of the various 'bays' to be changed in the field, at a 
 * [MKS 'Tundra' Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) 
 * [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
 ### ModuleSwappableConverterNew
 
-Allows the functionality of the various 'bays' to be changed in the field, at a cost.  Used in the following part(s): 
+Swappable Converter New  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MEU-100 Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-pulse-drill) 
 * [MEU-100-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-100-a-pulse-drill) 
+* [MEU-500 Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-pulse-drill) 
+* [MEU-500-A Pulse Drill](Parts-%28MKS-General-Components%29#meu-500-a-pulse-drill) 
+* [Industrial Strip Miner](Parts-%28MKS-General-Components%29#industrial-strip-miner) 
+* [Automated Industrial Strip Miner](Parts-%28MKS-General-Components%29#automated-industrial-strip-miner) 
 ---
 
 ## Weight Distribution
@@ -655,7 +692,7 @@ Weight Distribution modules affect how parts interact (or don't) with the KSP ph
 
 ### ModuleWeightDistributableCargo
 
-Allows the part to have its mass  dynamically redistributed across the craft.  Used in the following part(s): 
+Weight Distributable Cargo  Used in the following part(s): 
 
 * [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
 * [MKS 'Ranger' Airlock](Parts-%28Ranger-Series%29#mks-ranger-airlock) 
@@ -673,9 +710,166 @@ Allows the part to have its mass  dynamically redistributed across the craft.  U
 * [MKS 'Ranger' Smelt-O-Matic Portable Smelter](Parts-%28Ranger-Series%29#mks-ranger-smelt-o-matic-portable-smelter) 
 * [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+---
+
+## Animation
+
+Animation modules affect how the apart is animated.
+
+### USIAnimatedFuelTank
+
+USI Animated Fuel Tank  Used in the following part(s): 
+
+* [Inflatable LFO Tank](Parts-%28MKS-General-Components%29#inflatable-lfo-tank) 
+### USIAnimation
+
+USI Animation  Used in the following part(s): 
+
+* [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
+* [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
+* [MKS 'Duna' Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) 
+* [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
+* [MKS 'Duna' Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) 
+* [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
+* [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
+* ['Sunflower' Portable Light Kit](#sunflower-portable-light-kit) 
+* [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
+* [MKS 'Ranger' Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-habitation-module) 
+* [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
+* [MKS 'Ranger' Mini-Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-mini-habitation-module) 
+* [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
+* [MKS 'Tundra' Expandable Habitat (2.75m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(2.75m)) 
+* [MKS 'Tundra' Expandable Habitat (4.25m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(4.25m)) 
+* [MKS 'Tundra' Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) 
+* [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
+---
+
+## Core
+
+Core modules are associated with core KSP capabilities
+
+### ModuleWheelBase
+
+Wheel Base  Used in the following part(s): 
+
+* [Landing Modular Wheel](Parts-%28MKS-General-Components%29#landing-modular-wheel) 
+### ModuleWheelBrakes
+
+Wheel Brakes  Used in the following part(s): 
+
+* [Landing Modular Wheel](Parts-%28MKS-General-Components%29#landing-modular-wheel) 
+### ModuleWheelDeployment
+
+Wheel Deployment  Used in the following part(s): 
+
+* [Landing Modular Wheel](Parts-%28MKS-General-Components%29#landing-modular-wheel) 
+### ModuleWheelMotor
+
+Wheel Motor  Used in the following part(s): 
+
+* [Landing Modular Wheel](Parts-%28MKS-General-Components%29#landing-modular-wheel) 
+### ModuleWheelSteering
+
+Wheel Steering  Used in the following part(s): 
+
+* [Landing Modular Wheel](Parts-%28MKS-General-Components%29#landing-modular-wheel) 
+### ModuleWheelSuspension
+
+Wheel Suspension  Used in the following part(s): 
+
+* [Landing Modular Wheel](Parts-%28MKS-General-Components%29#landing-modular-wheel) 
+---
+
+## Experience
+
+Experience modules affect how experience is accumulated and reported.
+
+### SpaceAcademy
+
+Space Academy  Used in the following part(s): 
+
+* [MKS 'Tundra' Training Akademy](Parts-%28Tundra-Series%29#mks-tundra-training-akademy) 
+---
+
+## Logistics
+
+Logistics modules affect how the part interacts with the local, planetary, and orbital logistics systems
+
+### USI_ModuleFieldRepair
+
+USI Field Repair  Used in the following part(s): 
+
+* [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
+* [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
+* [MKS 'Duna' Colonization Module](Parts-%28Duna-Series%29#mks-duna-colonization-module) 
+* [MKS 'Duna' Logistics Center](Parts-%28Duna-Series%29#mks-duna-logistics-center) 
+* [MKS 'Duna' Medical Bay](Parts-%28Duna-Series%29#mks-duna-medical-bay) 
+* [MKS 'Duna' Power Distribution Unit](Parts-%28Duna-Series%29#mks-duna-power-distribution-unit) 
+* [MKS 'Duna' Pioneer Module](Parts-%28Duna-Series%29#mks-duna-pioneer-module) 
+* [MKS 'Ranger' Agricultural Module](Parts-%28Ranger-Series%29#mks-ranger-agricultural-module) 
+* [MKS 'Ranger' Crush-O-Matic Portable Extractor](Parts-%28Ranger-Series%29#mks-ranger-crush-o-matic-portable-extractor) 
+* [MKS 'Ranger' Habitation Module](Parts-%28Ranger-Series%29#mks-ranger-habitation-module) 
+* [MKS 'Ranger' Regolith Sifter](Parts-%28Ranger-Series%29#mks-ranger-regolith-sifter) 
+* [MKS 'Ranger' Smelt-O-Matic Portable Smelter](Parts-%28Ranger-Series%29#mks-ranger-smelt-o-matic-portable-smelter) 
+* [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
+* [MKS 'Tundra' Expandable Habitat (2.75m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(2.75m)) 
+* [MKS 'Tundra' Expandable Habitat (4.25m)](Parts-%28Tundra-Series%29#mks-tundra-expandable-habitat-(4.25m)) 
+* [MKS 'Tundra' Agriculture Module (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-agriculture-module-(2.5m)) 
+* [MKS 'Tundra' Agriculture Module (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-agriculture-module-(3.75m)) 
+* [MKS 'Tundra' Agriculture Support Module](Parts-%28Tundra-Series%29#mks-tundra-agriculture-support-module) 
+* [MKS 'Tundra' Assembly Plant](Parts-%28Tundra-Series%29#mks-tundra-assembly-plant) 
+* [MKS 'Tundra' Habitation Ring](Parts-%28Tundra-Series%29#mks-tundra-habitation-ring) 
+* [MKS 'Tundra' Kerbitat (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(2.5m)) 
+* [MKS 'Tundra' Kerbitat (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-kerbitat-(3.75m)) 
+* [MKS 'Tundra' Colonization Module (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-colonization-module-(2.5m)) 
+* [MKS 'Tundra' Colonization Module (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-colonization-module-(3.75m)) 
+* [MKS 'Tundra' Medical Bay (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(2.5m)) 
+* [MKS 'Tundra' Medical Bay (3.75m)](Parts-%28Tundra-Series%29#mks-tundra-medical-bay-(3.75m)) 
+* [MKS 'Tundra' Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) 
+* [MKS 'Tundra' Power Distribution Unit](Parts-%28Tundra-Series%29#mks-tundra-power-distribution-unit) 
+* [MKS 'Tundra' Pioneer + Logistics Module](Parts-%28Tundra-Series%29#mks-tundra-pioneer-+-logistics-module) 
+* [MKS 'Tundra' Recycling Module](Parts-%28Tundra-Series%29#mks-tundra-recycling-module) 
+* [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
+* [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
+* [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
+### USI_ModuleRecycleBin
+
+USI Recycle Bin  Used in the following part(s): 
+
+* [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
+* [MKS 'Ranger' Inflatable Workshop](Parts-%28Ranger-Series%29#mks-ranger-inflatable-workshop) 
+* [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
+* [MKS 'Tundra' Nuclear Fuel Plant](Parts-%28Tundra-Series%29#mks-tundra-nuclear-fuel-plant) 
+* [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+### USI_ModuleResourceWarehouse
+
+USI Resource Warehouse  Used in the following part(s): 
+
+* [MKS 'Ranger' Inflatable Storage Module](Parts-%28Ranger-Series%29#mks-ranger-inflatable-storage-module) 
+* [MKS 'Tundra' Inflatable Storage Module](Parts-%28Tundra-Series%29#mks-tundra-inflatable-storage-module) 
+---
+
+## Resource Management
+
+Resource Management Modules affect how resources are produced and consumed
+
+### USI_ModuleDemolition
+
+USI Demolition  Used in the following part(s): 
+
+#N/A
+---
+
+## Weight Distribution
+
+Weight Distribution modules affect how parts interact (or don't) with the KSP physics model
+
 ### ModuleWeightDistributor
 
-Allows the part to dynamically redistribute the mass so that it is centered in the craft.  Used in the following part(s): 
+Weight Distributor  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -687,7 +881,7 @@ Allows the part to dynamically redistribute the mass so that it is centered in t
 * [MKS 'Ranger' Anchor Hub](Parts-%28Ranger-Series%29#mks-ranger-anchor-hub) 
 ### USI_InertialDampener
 
-Allows for the mass to be 'discounted' when physics is initiate, resulting in a stable craft on the ground upon resumption of a scene.  Used in the following part(s): 
+USI Inertial Dampener  Used in the following part(s): 
 
 * [MKS 'Duna' Agriculture Module](Parts-%28Duna-Series%29#mks-duna-agriculture-module) 
 * [MKS 'Duna' Kerbitat](Parts-%28Duna-Series%29#mks-duna-kerbitat) 
@@ -742,3 +936,8 @@ Allows for the mass to be 'discounted' when physics is initiate, resulting in a 
 * [MKS 'Tundra' Industrial Refinery](Parts-%28Tundra-Series%29#mks-tundra-industrial-refinery) 
 * [MKS 'Tundra' Industrial Regolith Sifter](Parts-%28Tundra-Series%29#mks-tundra-industrial-regolith-sifter) 
 * [MKS 'Tundra' Mobile Workshop (2.5m)](Parts-%28Tundra-Series%29#mks-tundra-mobile-workshop-(2.5m)) 
+* [Landing Stabilizer](Parts-%28MKS-General-Components%29#landing-stabilizer) 
+* [Material Processing Unit (1.25m)](#material-processing-unit-(1.25m)) 
+* [Material Processing Unit (2.5m)](#material-processing-unit-(2.5m)) 
+* [Material Processing Unit (3.75m)](#material-processing-unit-(3.75m)) 
+* [Wide landing leg](Parts-%28MKS-General-Components%29#wide-landing-leg) 
