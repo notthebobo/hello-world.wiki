@@ -3,9 +3,11 @@
 [USI-LS](https://github.com/BobPalmer/USI-LS/wiki) is the default life support system for UKS. TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated.
 
 USI-LS encompasses three different components: `Supplies`, Habitation, and Home Sickness.
-* `Supplies` represent are a single resource that represents all the components required for basic survival: food, water, and oxygen. 
-* Habitation determines how long a Kerbal will stay in a place without any consequences, including from becoming grumpy, stopping work, becoming a Tourist (stopping all work), or even dieing, depending on the USI-LS configurations. This is primarily a factor of how much room a kerbal has to move around in and can be influenced by adding additional seats, viewing areas, and living space.
+* [`Supplies`](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#supplies) represent are a single resource that represents all the components required for basic survival: food, water, and oxygen. 
+* [Habitation](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#habitation) determines how long a Kerbal will stay in a place without any consequences, including from becoming grumpy, stopping work, becoming a Tourist (stopping all work), or even dieing, depending on the USI-LS configurations. This is primarily a factor of how much room a kerbal has to move around in and can be influenced by adding additional seats, viewing areas, and living space.
 * All kerbals eventually must return to kerbin, unless they have enough creature comforts to not miss home. The homesickness timer trackswhen a kerbal must be within 70km of Kerbin.  Passing this threshold turns the kerbal into a tourist, and they must either visit a Med Bay or return to Kerbin to be restored to their proper skill.
+
+Not meeting these criteria can have different consequences, controlled by the USI-LS Control panel.  Effects include: None, Grouchy, Mutiny, Return. MIA, and KIA.
 
 * [USI Life Support](#usi-ls)
     * [LS Parts](#ls-parts)
