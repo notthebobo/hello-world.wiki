@@ -1,6 +1,6 @@
 ## Life Support in USI Kolonization System (UKS)
 
-[USI-LS](https://github.com/BobPalmer/USI-LS/wiki) is the default life support system for UKS. TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated.
+_Note: [USI-LS](https://github.com/BobPalmer/USI-LS/wiki) is the default life support system for UKS. TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated._
 
 USI-LS uses `Supplies`](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#supplies). or Nutritional Organic Meal Substitute (N.O.M.S.), a single resource that represents food and water for required for each kerbal.  Not meeting a kerbal's `Supplies` requirements can have different consequences, controlled by the Life Support Setup menu.
 
