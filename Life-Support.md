@@ -2,7 +2,9 @@
 
 _Note: [USI-LS](https://github.com/BobPalmer/USI-LS/wiki) is the default life support system for UKS. TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated._
 
-USI-LS uses `Supplies`](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#supplies). or Nutritional Organic Meal Substitute (N.O.M.S.), a single resource that represents food and water for required for each kerbal.  Not meeting a kerbal's `Supplies` requirements can have different consequences, controlled by the Life Support Setup menu.
+USI-LS uses [`Supplies`](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#supplies), or Nutritional Organic Meal Substitute (N.O.M.S.), as the single resource that represents food and water required for each kerbal.  Not meeting a kerbal's `Supplies` requirements can have different consequences, controlled by the Life Support Setup menu.
+
+For more USI Life Support documentation, check **[the USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)**.
 
 * [USI Life Support](#usi-ls)
     * [LS Parts](#ls-parts)
@@ -24,8 +26,6 @@ USI-LS uses `Supplies`](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#supp
 
 ### <a name="usi-ls">USI Life Support (0.5.4) for USI Kolonization System (MKS 0.50.5)
 
-For more USI Life Support documentation, check **[the USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)**.
-
 USI Life Support is a simplified life support system that relies on four resources to keep your Kerbals alive:
 
 * :zap:`ElectricCharge`, a stock resource in the game.
@@ -33,9 +33,9 @@ USI Life Support is a simplified life support system that relies on four resourc
 * :poop:`Mulch`, a byproduct of :green_apple:`Supplies` consumption which can be recycled back into :green_apple:`Supplies`.
 * :seedling:`Fertilizer`, used in some early conversion cycles and for more an efficient production. Can be produced, if you have MKS installed.
 
-:zap:`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 :zap:`ElectricCharge` per second which 36 EC/hr. If you lack solar panels or RTGs, make sure you have a large enough battery for your mission!
+:zap:`ElectricCharge` is part of the stock game, produced by solar panels, batteries, etc. Kerbals require 0.01 :zap:`ElectricCharge` per second which 36 EC/hr. If you lack solar panels or RTGs, make sure you have a large enough battery for your mission!
 
-:green_apple:`Supplies` are provided by USI Life Support containers. The supplies consumed by a single kerbal is set at 1.8/hour for USI-LS with and without UKS installed.
+The :green_apple:`Supplies` consumed by a single kerbal is set at 1.8/hour.
 
 |  | Supplies Consumed | Mulch Produced |
 |---|---|---|
