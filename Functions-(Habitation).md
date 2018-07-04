@@ -1,0 +1,1 @@
+[Habitation](https://github.com/UmbraSpaceIndustries/USI-LS/wiki#habitation) determines how long a Kerbal will stay in a place without any consequences. This is primarily a factor of how much room a kerbal has to move around and can be influenced by adding additional seats, viewing areas, and living space.
